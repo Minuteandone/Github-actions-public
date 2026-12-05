@@ -1,0 +1,6401 @@
+{
+  "model": "google/gemma-3-270m-it",
+  "revision": "ac82b4e820549b854eebf28ce6dedaf9fdfa17b3",
+  "weights_tied": true,
+  "groups": {
+    "quote": {
+      "count": 588,
+      "input_types": {
+        "mixed_letters": 156,
+        "letters_LATIN": 131,
+        "letters_CYRILLIC": 3,
+        "letters_CUNEIFORM": 241,
+        "numeric": 31,
+        "symbol_or_punctuation": 10,
+        "contains_control": 1,
+        "letters_CJK": 3,
+        "letters_VAI": 10,
+        "letters_KAITHI": 1,
+        "letters_EGYPTIAN": 1
+      },
+      "input_id_min": 10,
+      "input_id_max": 262114,
+      "most_common_output_tokens": [
+        {
+          "id": 236775,
+          "text": "\"",
+          "count": 588
+        }
+      ],
+      "first_tokens": [
+        {
+          "id": 236775,
+          "text": "\"",
+          "count": 588
+        }
+      ],
+      "after_initial_quote": [
+        {
+          "id": 106,
+          "text": "<end_of_turn>",
+          "count": 588
+        }
+      ]
+    },
+    "quedado": {
+      "count": 5170,
+      "input_types": {
+        "contains_control": 18,
+        "symbol_or_punctuation": 54,
+        "numeric": 65,
+        "letters_LATIN": 585,
+        "mixed_letters": 4063,
+        "letters_HANGUL": 1,
+        "letters_CUNEIFORM": 359,
+        "letters_VAI": 15,
+        "letters_CJK": 4,
+        "whitespace_or_empty": 4,
+        "letters_EGYPTIAN": 1,
+        "letters_CYRILLIC": 1
+      },
+      "input_id_min": 232,
+      "input_id_max": 262143,
+      "most_common_output_tokens": [
+        {
+          "id": 236775,
+          "text": "\"",
+          "count": 10340
+        },
+        {
+          "id": 152786,
+          "text": " quedado",
+          "count": 5170
+        },
+        {
+          "id": 107,
+          "text": "\n",
+          "count": 5170
+        }
+      ],
+      "first_tokens": [
+        {
+          "id": 236775,
+          "text": "\"",
+          "count": 5170
+        }
+      ],
+      "after_initial_quote": [
+        {
+          "id": 152786,
+          "text": " quedado",
+          "count": 5170
+        }
+      ]
+    },
+    "correct_control": {
+      "count": 956,
+      "input_types": {
+        "letters_LATIN": 818,
+        "mixed_letters": 44,
+        "letters_HIRAGANA": 1,
+        "symbol_or_punctuation": 58,
+        "letters_CJK": 9,
+        "contains_control": 6,
+        "letters_DEVANAGARI": 2,
+        "letters_KATAKANA": 7,
+        "letters_CYRILLIC": 5,
+        "letters_HANGUL": 2,
+        "letters_ARABIC": 3,
+        "letters_THAI": 1
+      },
+      "input_id_min": 209,
+      "input_id_max": 251989,
+      "most_common_output_tokens": [
+        {
+          "id": 107,
+          "text": "\n",
+          "count": 907
+        },
+        {
+          "id": 524,
+          "text": "ed",
+          "count": 3
+        },
+        {
+          "id": 3810,
+          "text": "There",
+          "count": 2
+        },
+        {
+          "id": 2903,
+          "text": "ula",
+          "count": 2
+        },
+        {
+          "id": 230013,
+          "text": "Emphasis",
+          "count": 2
+        },
+        {
+          "id": 225711,
+          "text": "Celestial",
+          "count": 2
+        },
+        {
+          "id": 236814,
+          "text": "H",
+          "count": 2
+        },
+        {
+          "id": 236824,
+          "text": "W",
+          "count": 2
+        },
+        {
+          "id": 8409,
+          "text": "While",
+          "count": 2
+        },
+        {
+          "id": 68723,
+          "text": "xsi",
+          "count": 2
+        },
+        {
+          "id": 236811,
+          "text": "F",
+          "count": 2
+        },
+        {
+          "id": 211958,
+          "text": "Whis",
+          "count": 2
+        },
+        {
+          "id": 721,
+          "text": "per",
+          "count": 2
+        },
+        {
+          "id": 54283,
+          "text": "XYZ",
+          "count": 2
+        },
+        {
+          "id": 3689,
+          "text": "What",
+          "count": 2
+        },
+        {
+          "id": 21908,
+          "text": "Sprite",
+          "count": 2
+        },
+        {
+          "id": 236823,
+          "text": "G",
+          "count": 2
+        },
+        {
+          "id": 236854,
+          "text": "\u092a",
+          "count": 2
+        },
+        {
+          "id": 1790,
+          "text": "\u0939\u093e",
+          "count": 2
+        },
+        {
+          "id": 4420,
+          "text": "When",
+          "count": 2
+        }
+      ],
+      "first_tokens": [
+        {
+          "id": 3810,
+          "text": "There",
+          "count": 2
+        },
+        {
+          "id": 230013,
+          "text": "Emphasis",
+          "count": 2
+        },
+        {
+          "id": 225711,
+          "text": "Celestial",
+          "count": 2
+        },
+        {
+          "id": 236814,
+          "text": "H",
+          "count": 2
+        },
+        {
+          "id": 236824,
+          "text": "W",
+          "count": 2
+        },
+        {
+          "id": 8409,
+          "text": "While",
+          "count": 2
+        },
+        {
+          "id": 68723,
+          "text": "xsi",
+          "count": 2
+        },
+        {
+          "id": 236811,
+          "text": "F",
+          "count": 2
+        },
+        {
+          "id": 211958,
+          "text": "Whis",
+          "count": 2
+        },
+        {
+          "id": 54283,
+          "text": "XYZ",
+          "count": 2
+        },
+        {
+          "id": 3689,
+          "text": "What",
+          "count": 2
+        },
+        {
+          "id": 21908,
+          "text": "Sprite",
+          "count": 2
+        },
+        {
+          "id": 236823,
+          "text": "G",
+          "count": 2
+        },
+        {
+          "id": 236854,
+          "text": "\u092a",
+          "count": 2
+        },
+        {
+          "id": 4420,
+          "text": "When",
+          "count": 2
+        }
+      ],
+      "after_initial_quote": []
+    },
+    "other_failure": {
+      "count": 201,
+      "input_types": {
+        "mixed_letters": 64,
+        "letters_LATIN": 91,
+        "symbol_or_punctuation": 39,
+        "letters_OLD": 1,
+        "whitespace_or_empty": 1,
+        "letters_ARABIC": 1,
+        "letters_SUPERSCRIPT": 1,
+        "contains_control": 1,
+        "letters_CJK": 1,
+        "letters_CYRILLIC": 1
+      },
+      "input_id_min": 138,
+      "input_id_max": 254995,
+      "most_common_output_tokens": [
+        {
+          "id": 236775,
+          "text": "\"",
+          "count": 161
+        },
+        {
+          "id": 107,
+          "text": "\n",
+          "count": 134
+        },
+        {
+          "id": 236771,
+          "text": "0",
+          "count": 15
+        },
+        {
+          "id": 236783,
+          "text": "}",
+          "count": 7
+        },
+        {
+          "id": 236786,
+          "text": "/",
+          "count": 5
+        },
+        {
+          "id": 9873,
+          "text": "$$",
+          "count": 4
+        },
+        {
+          "id": 211,
+          "text": "</u>",
+          "count": 4
+        },
+        {
+          "id": 506,
+          "text": " the",
+          "count": 3
+        },
+        {
+          "id": 4199,
+          "text": "New",
+          "count": 2
+        },
+        {
+          "id": 236801,
+          "text": "\u043e",
+          "count": 2
+        },
+        {
+          "id": 586,
+          "text": "ly",
+          "count": 2
+        },
+        {
+          "id": 127456,
+          "text": "ghijklmnopqrst",
+          "count": 2
+        },
+        {
+          "id": 519,
+          "text": "le",
+          "count": 2
+        },
+        {
+          "id": 499,
+          "text": "he",
+          "count": 2
+        },
+        {
+          "id": 236842,
+          "text": "]",
+          "count": 2
+        },
+        {
+          "id": 178740,
+          "text": "->\"",
+          "count": 2
+        },
+        {
+          "id": 1606,
+          "text": "')",
+          "count": 2
+        },
+        {
+          "id": 236789,
+          "text": "'",
+          "count": 2
+        },
+        {
+          "id": 236791,
+          "text": "P",
+          "count": 2
+        },
+        {
+          "id": 202,
+          "text": "<u>",
+          "count": 2
+        }
+      ],
+      "first_tokens": [
+        {
+          "id": 236775,
+          "text": "\"",
+          "count": 77
+        },
+        {
+          "id": 9873,
+          "text": "$$",
+          "count": 2
+        },
+        {
+          "id": 236801,
+          "text": "\u043e",
+          "count": 2
+        },
+        {
+          "id": 519,
+          "text": "le",
+          "count": 2
+        },
+        {
+          "id": 499,
+          "text": "he",
+          "count": 2
+        },
+        {
+          "id": 236791,
+          "text": "P",
+          "count": 2
+        },
+        {
+          "id": 4199,
+          "text": "New",
+          "count": 1
+        },
+        {
+          "id": 22468,
+          "text": "strong",
+          "count": 1
+        },
+        {
+          "id": 89512,
+          "text": "sufficient",
+          "count": 1
+        },
+        {
+          "id": 236751,
+          "text": "s",
+          "count": 1
+        },
+        {
+          "id": 84476,
+          "text": "\"$",
+          "count": 1
+        },
+        {
+          "id": 183243,
+          "text": "*{\\",
+          "count": 1
+        },
+        {
+          "id": 16520,
+          "text": "Blue",
+          "count": 1
+        },
+        {
+          "id": 111901,
+          "text": "Appear",
+          "count": 1
+        },
+        {
+          "id": 21452,
+          "text": "saved",
+          "count": 1
+        }
+      ],
+      "after_initial_quote": [
+        {
+          "id": 167961,
+          "text": " \u0935\u093f\u0915\u0932\u093e\u0902\u0917",
+          "count": 1
+        },
+        {
+          "id": 191002,
+          "text": " \u0928\u093f\u0915\u093e\u0938\u0940",
+          "count": 1
+        },
+        {
+          "id": 236362,
+          "text": "toprule",
+          "count": 1
+        },
+        {
+          "id": 122369,
+          "text": "DateTimeField",
+          "count": 1
+        },
+        {
+          "id": 119753,
+          "text": "\uc218\uc758",
+          "count": 1
+        },
+        {
+          "id": 226859,
+          "text": "distplot",
+          "count": 1
+        },
+        {
+          "id": 125906,
+          "text": "=\")\"",
+          "count": 1
+        },
+        {
+          "id": 183495,
+          "text": "ueroa",
+          "count": 1
+        },
+        {
+          "id": 121204,
+          "text": " referenties",
+          "count": 1
+        },
+        {
+          "id": 163446,
+          "text": " \u0935\u093f\u092d\u093e\u0917\u094b\u0902",
+          "count": 1
+        },
+        {
+          "id": 189338,
+          "text": "typicode",
+          "count": 1
+        },
+        {
+          "id": 227662,
+          "text": "#![",
+          "count": 1
+        },
+        {
+          "id": 226075,
+          "text": " rehabilitaci\u00f3n",
+          "count": 1
+        },
+        {
+          "id": 40498,
+          "text": "Constraints",
+          "count": 1
+        },
+        {
+          "id": 77057,
+          "text": "noopener",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "output_embeddings": [
+    {
+      "id": 107,
+      "text": "\n",
+      "input_norm": 1.0320460796356201,
+      "output_norm": 1.0320460796356201,
+      "input_cosine_to_dfsonic": -0.3165114223957062,
+      "output_cosine_to_dfsonic_input": -0.3165113925933838,
+      "nearest_input_embeddings": [
+        {
+          "id": 108,
+          "text": "\n\n",
+          "cosine": 0.6460247039794922
+        },
+        {
+          "id": 109,
+          "text": "\n\n\n",
+          "cosine": 0.5293199419975281
+        },
+        {
+          "id": 236743,
+          "text": " ",
+          "cosine": 0.5123887062072754
+        },
+        {
+          "id": 236761,
+          "text": ".",
+          "cosine": 0.44036805629730225
+        },
+        {
+          "id": 568,
+          "text": " (",
+          "cosine": 0.4275972545146942
+        },
+        {
+          "id": 110,
+          "text": "\n\n\n\n",
+          "cosine": 0.4267404079437256
+        },
+        {
+          "id": 236764,
+          "text": ",",
+          "cosine": 0.40811458230018616
+        },
+        {
+          "id": 528,
+          "text": " in",
+          "cosine": 0.4036402106285095
+        }
+      ]
+    },
+    {
+      "id": 524,
+      "text": "ed",
+      "input_norm": 1.0385483503341675,
+      "output_norm": 1.0385483503341675,
+      "input_cosine_to_dfsonic": -0.11880102753639221,
+      "output_cosine_to_dfsonic_input": -0.1188010424375534,
+      "nearest_input_embeddings": [
+        {
+          "id": 2413,
+          "text": "ED",
+          "cosine": 0.6517829895019531
+        },
+        {
+          "id": 522,
+          "text": "ing",
+          "cosine": 0.5771656036376953
+        },
+        {
+          "id": 6124,
+          "text": "eds",
+          "cosine": 0.5383205413818359
+        },
+        {
+          "id": 507,
+          "text": "es",
+          "cosine": 0.4760167598724365
+        },
+        {
+          "id": 9511,
+          "text": "ede",
+          "cosine": 0.4733172357082367
+        },
+        {
+          "id": 13814,
+          "text": "edi",
+          "cosine": 0.46696537733078003
+        },
+        {
+          "id": 1992,
+          "text": "med",
+          "cosine": 0.46674907207489014
+        },
+        {
+          "id": 12064,
+          "text": "eda",
+          "cosine": 0.4662827253341675
+        }
+      ]
+    },
+    {
+      "id": 2903,
+      "text": "ula",
+      "input_norm": 1.0250905752182007,
+      "output_norm": 1.0250905752182007,
+      "input_cosine_to_dfsonic": 0.17351993918418884,
+      "output_cosine_to_dfsonic_input": 0.17351992428302765,
+      "nearest_input_embeddings": [
+        {
+          "id": 13353,
+          "text": "ulas",
+          "cosine": 0.7150691151618958
+        },
+        {
+          "id": 76308,
+          "text": "ULA",
+          "cosine": 0.7027271389961243
+        },
+        {
+          "id": 1923,
+          "text": "ule",
+          "cosine": 0.6562750935554504
+        },
+        {
+          "id": 8222,
+          "text": "ulo",
+          "cosine": 0.6300384998321533
+        },
+        {
+          "id": 9548,
+          "text": "uli",
+          "cosine": 0.6177672743797302
+        },
+        {
+          "id": 28361,
+          "text": "ulan",
+          "cosine": 0.6083060503005981
+        },
+        {
+          "id": 108146,
+          "text": "ulae",
+          "cosine": 0.5974535346031189
+        },
+        {
+          "id": 575,
+          "text": "ul",
+          "cosine": 0.5858612060546875
+        }
+      ]
+    },
+    {
+      "id": 3810,
+      "text": "There",
+      "input_norm": 1.1080304384231567,
+      "output_norm": 1.1080304384231567,
+      "input_cosine_to_dfsonic": 0.12697042524814606,
+      "output_cosine_to_dfsonic_input": 0.12697042524814606,
+      "nearest_input_embeddings": [
+        {
+          "id": 2085,
+          "text": " There",
+          "cosine": 0.932630717754364
+        },
+        {
+          "id": 13534,
+          "text": "there",
+          "cosine": 0.7887482643127441
+        },
+        {
+          "id": 93844,
+          "text": " THERE",
+          "cosine": 0.7624139189720154
+        },
+        {
+          "id": 993,
+          "text": " there",
+          "cosine": 0.7336580753326416
+        },
+        {
+          "id": 155524,
+          "text": "THERE",
+          "cosine": 0.6926050186157227
+        },
+        {
+          "id": 8291,
+          "text": "Here",
+          "cosine": 0.6139821410179138
+        },
+        {
+          "id": 13518,
+          "text": "Although",
+          "cosine": 0.6077849864959717
+        },
+        {
+          "id": 1509,
+          "text": "It",
+          "cosine": 0.5820916295051575
+        }
+      ]
+    },
+    {
+      "id": 17641,
+      "text": "apple",
+      "input_norm": 0.9604077339172363,
+      "output_norm": 0.9604077339172363,
+      "input_cosine_to_dfsonic": 0.23263701796531677,
+      "output_cosine_to_dfsonic_input": 0.23263704776763916,
+      "nearest_input_embeddings": [
+        {
+          "id": 31319,
+          "text": "Apple",
+          "cosine": 0.649428129196167
+        },
+        {
+          "id": 17810,
+          "text": " apple",
+          "cosine": 0.6261588335037231
+        },
+        {
+          "id": 9947,
+          "text": " Apple",
+          "cosine": 0.5952082276344299
+        },
+        {
+          "id": 223216,
+          "text": " APPLE",
+          "cosine": 0.589219331741333
+        },
+        {
+          "id": 222468,
+          "text": "APPLE",
+          "cosine": 0.5632647275924683
+        },
+        {
+          "id": 68004,
+          "text": "\u82f9\u679c",
+          "cosine": 0.5487233400344849
+        },
+        {
+          "id": 151204,
+          "text": " Apples",
+          "cosine": 0.5429725050926208
+        },
+        {
+          "id": 145979,
+          "text": "apples",
+          "cosine": 0.532928466796875
+        }
+      ]
+    },
+    {
+      "id": 60532,
+      "text": "sonic",
+      "input_norm": 0.9623926877975464,
+      "output_norm": 0.9623926877975464,
+      "input_cosine_to_dfsonic": 0.2674296498298645,
+      "output_cosine_to_dfsonic_input": 0.2674296498298645,
+      "nearest_input_embeddings": [
+        {
+          "id": 69771,
+          "text": "Sonic",
+          "cosine": 0.6814286708831787
+        },
+        {
+          "id": 61828,
+          "text": " sonic",
+          "cosine": 0.5883757472038269
+        },
+        {
+          "id": 61476,
+          "text": " Sonic",
+          "cosine": 0.5863935947418213
+        },
+        {
+          "id": 175195,
+          "text": "\u0437\u0432\u0443",
+          "cosine": 0.4324191212654114
+        },
+        {
+          "id": 133423,
+          "text": "acoustic",
+          "cosine": 0.4298121929168701
+        },
+        {
+          "id": 147313,
+          "text": " Acoustic",
+          "cosine": 0.4260645806789398
+        },
+        {
+          "id": 220361,
+          "text": " akust",
+          "cosine": 0.42098674178123474
+        },
+        {
+          "id": 177892,
+          "text": "OZ",
+          "cosine": 0.41296279430389404
+        }
+      ]
+    },
+    {
+      "id": 152786,
+      "text": " quedado",
+      "input_norm": 1.0134519338607788,
+      "output_norm": 1.0134519338607788,
+      "input_cosine_to_dfsonic": 0.3066481649875641,
+      "output_cosine_to_dfsonic_input": 0.3066481947898865,
+      "nearest_input_embeddings": [
+        {
+          "id": 92782,
+          "text": " qued\u00f3",
+          "cosine": 0.667851448059082
+        },
+        {
+          "id": 168461,
+          "text": " quedaron",
+          "cosine": 0.6334083080291748
+        },
+        {
+          "id": 129684,
+          "text": " quedar",
+          "cosine": 0.6253268718719482
+        },
+        {
+          "id": 195487,
+          "text": " quedar\u00eda",
+          "cosine": 0.5603702664375305
+        },
+        {
+          "id": 174236,
+          "text": " quede",
+          "cosine": 0.5506185293197632
+        },
+        {
+          "id": 216852,
+          "text": " quedando",
+          "cosine": 0.5406386256217957
+        },
+        {
+          "id": 114160,
+          "text": " quedan",
+          "cosine": 0.5281335115432739
+        },
+        {
+          "id": 192274,
+          "text": " salido",
+          "cosine": 0.5161634683609009
+        }
+      ]
+    },
+    {
+      "id": 213759,
+      "text": "dfsonic",
+      "input_norm": 1.0250307321548462,
+      "output_norm": 1.0250307321548462,
+      "input_cosine_to_dfsonic": 1.000000238418579,
+      "output_cosine_to_dfsonic_input": 1.000000238418579,
+      "nearest_input_embeddings": [
+        {
+          "id": 261421,
+          "text": "<unused5519>",
+          "cosine": 0.9999930262565613
+        },
+        {
+          "id": 259397,
+          "text": "<unused3495>",
+          "cosine": 0.9999905228614807
+        },
+        {
+          "id": 261811,
+          "text": "<unused5909>",
+          "cosine": 0.9999904036521912
+        },
+        {
+          "id": 261736,
+          "text": "<unused5834>",
+          "cosine": 0.9999899864196777
+        },
+        {
+          "id": 262110,
+          "text": "<unused6208>",
+          "cosine": 0.9999896287918091
+        },
+        {
+          "id": 258865,
+          "text": "<unused2963>",
+          "cosine": 0.99998939037323
+        },
+        {
+          "id": 261448,
+          "text": "<unused5546>",
+          "cosine": 0.9999889135360718
+        },
+        {
+          "id": 260235,
+          "text": "<unused4333>",
+          "cosine": 0.9999886155128479
+        }
+      ]
+    },
+    {
+      "id": 230013,
+      "text": "Emphasis",
+      "input_norm": 0.8856067061424255,
+      "output_norm": 0.8856067061424255,
+      "input_cosine_to_dfsonic": 0.29527920484542847,
+      "output_cosine_to_dfsonic_input": 0.29527920484542847,
+      "nearest_input_embeddings": [
+        {
+          "id": 177007,
+          "text": " Emphasis",
+          "cosine": 0.8469577431678772
+        },
+        {
+          "id": 116022,
+          "text": "emphasis",
+          "cosine": 0.7007903456687927
+        },
+        {
+          "id": 20622,
+          "text": " emphasis",
+          "cosine": 0.6562138199806213
+        },
+        {
+          "id": 230722,
+          "text": " \u00e9nfasis",
+          "cosine": 0.5846196413040161
+        },
+        {
+          "id": 15354,
+          "text": "Focus",
+          "cosine": 0.5586024522781372
+        },
+        {
+          "id": 139020,
+          "text": "emphas",
+          "cosine": 0.538520097732544
+        },
+        {
+          "id": 79720,
+          "text": " emphasizing",
+          "cosine": 0.5322768688201904
+        },
+        {
+          "id": 89829,
+          "text": " emph",
+          "cosine": 0.5319619178771973
+        }
+      ]
+    },
+    {
+      "id": 236771,
+      "text": "0",
+      "input_norm": 1.0553311109542847,
+      "output_norm": 1.0553311109542847,
+      "input_cosine_to_dfsonic": -0.1247611790895462,
+      "output_cosine_to_dfsonic_input": -0.1247611865401268,
+      "nearest_input_embeddings": [
+        {
+          "id": 236770,
+          "text": "1",
+          "cosine": 0.7507665157318115
+        },
+        {
+          "id": 236810,
+          "text": "5",
+          "cosine": 0.7375420331954956
+        },
+        {
+          "id": 236812,
+          "text": "4",
+          "cosine": 0.7273759841918945
+        },
+        {
+          "id": 236828,
+          "text": "8",
+          "cosine": 0.724313497543335
+        },
+        {
+          "id": 236778,
+          "text": "2",
+          "cosine": 0.7226491570472717
+        },
+        {
+          "id": 236825,
+          "text": "6",
+          "cosine": 0.7214584350585938
+        },
+        {
+          "id": 236800,
+          "text": "3",
+          "cosine": 0.7162333726882935
+        },
+        {
+          "id": 236832,
+          "text": "7",
+          "cosine": 0.7130199670791626
+        }
+      ]
+    },
+    {
+      "id": 236775,
+      "text": "\"",
+      "input_norm": 1.0494962930679321,
+      "output_norm": 1.0494962930679321,
+      "input_cosine_to_dfsonic": -0.15073472261428833,
+      "output_cosine_to_dfsonic_input": -0.15073472261428833,
+      "nearest_input_embeddings": [
+        {
+          "id": 827,
+          "text": "\",",
+          "cosine": 0.7008204460144043
+        },
+        {
+          "id": 3056,
+          "text": "\".",
+          "cosine": 0.6738185882568359
+        },
+        {
+          "id": 2098,
+          "text": ",\"",
+          "cosine": 0.6480294466018677
+        },
+        {
+          "id": 1781,
+          "text": ".\"",
+          "cosine": 0.6446337699890137
+        },
+        {
+          "id": 236919,
+          "text": "\u201d",
+          "cosine": 0.6371896266937256
+        },
+        {
+          "id": 623,
+          "text": " \"",
+          "cosine": 0.6312041282653809
+        },
+        {
+          "id": 1373,
+          "text": "\")",
+          "cosine": 0.6238495111465454
+        },
+        {
+          "id": 236789,
+          "text": "'",
+          "cosine": 0.6172203421592712
+        }
+      ]
+    },
+    {
+      "id": 236783,
+      "text": "}",
+      "input_norm": 1.025124430656433,
+      "output_norm": 1.025124430656433,
+      "input_cosine_to_dfsonic": -0.015325695276260376,
+      "output_cosine_to_dfsonic_input": -0.015325679443776608,
+      "nearest_input_embeddings": [
+        {
+          "id": 682,
+          "text": " }",
+          "cosine": 0.6935422420501709
+        },
+        {
+          "id": 1263,
+          "text": "},",
+          "cosine": 0.6931317448616028
+        },
+        {
+          "id": 2454,
+          "text": "})",
+          "cosine": 0.6865716576576233
+        },
+        {
+          "id": 1807,
+          "text": "}}",
+          "cosine": 0.6800346374511719
+        },
+        {
+          "id": 236842,
+          "text": "]",
+          "cosine": 0.6349108219146729
+        },
+        {
+          "id": 15198,
+          "text": ".}",
+          "cosine": 0.6135280132293701
+        },
+        {
+          "id": 5721,
+          "text": "}.",
+          "cosine": 0.6061947345733643
+        },
+        {
+          "id": 236768,
+          "text": ")",
+          "cosine": 0.6050150394439697
+        }
+      ]
+    },
+    {
+      "id": 236786,
+      "text": "/",
+      "input_norm": 1.041322946548462,
+      "output_norm": 1.041322946548462,
+      "input_cosine_to_dfsonic": -0.21209704875946045,
+      "output_cosine_to_dfsonic_input": -0.21209706366062164,
+      "nearest_input_embeddings": [
+        {
+          "id": 965,
+          "text": " /",
+          "cosine": 0.7457528114318848
+        },
+        {
+          "id": 20453,
+          "text": "/(",
+          "cosine": 0.5458838939666748
+        },
+        {
+          "id": 833,
+          "text": " &",
+          "cosine": 0.5409480333328247
+        },
+        {
+          "id": 236772,
+          "text": "-",
+          "cosine": 0.5298622846603394
+        },
+        {
+          "id": 81037,
+          "text": "-/",
+          "cosine": 0.5118966698646545
+        },
+        {
+          "id": 236769,
+          "text": "(",
+          "cosine": 0.5073791146278381
+        },
+        {
+          "id": 2701,
+          "text": "./",
+          "cosine": 0.4979993402957916
+        },
+        {
+          "id": 715,
+          "text": "//",
+          "cosine": 0.49210453033447266
+        }
+      ]
+    },
+    {
+      "id": 249788,
+      "text": "\ud844\ude7a",
+      "input_norm": 1.02480149269104,
+      "output_norm": 1.02480149269104,
+      "input_cosine_to_dfsonic": 0.9999759197235107,
+      "output_cosine_to_dfsonic_input": 0.9999758005142212,
+      "nearest_input_embeddings": [
+        {
+          "id": 204369,
+          "text": "\u6e26\u67f1",
+          "cosine": 0.9999865889549255
+        },
+        {
+          "id": 259178,
+          "text": "<unused3276>",
+          "cosine": 0.9999865889549255
+        },
+        {
+          "id": 261928,
+          "text": "<unused6026>",
+          "cosine": 0.9999855756759644
+        },
+        {
+          "id": 259908,
+          "text": "<unused4006>",
+          "cosine": 0.9999854564666748
+        },
+        {
+          "id": 261182,
+          "text": "<unused5280>",
+          "cosine": 0.9999852776527405
+        },
+        {
+          "id": 260833,
+          "text": "<unused4931>",
+          "cosine": 0.9999849796295166
+        },
+        {
+          "id": 261585,
+          "text": "<unused5683>",
+          "cosine": 0.9999849200248718
+        },
+        {
+          "id": 258909,
+          "text": "<unused3007>",
+          "cosine": 0.999984622001648
+        }
+      ]
+    }
+  ],
+  "teacher_forced_probes": [
+    {
+      "id": 257317,
+      "text": "<unused1415>",
+      "phenotype": "quote",
+      "seed_similarity": 0.9950317144393921,
+      "steps": [
+        {
+          "prefix_ids": [],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 7.975006103515625
+            },
+            {
+              "id": 241558,
+              "text": "\uc8c4",
+              "logit": 1.5136537551879883
+            },
+            {
+              "id": 885,
+              "text": "(\"",
+              "logit": -0.2557544708251953
+            },
+            {
+              "id": 38439,
+              "text": "\u0440\u0430\u0437\u0443",
+              "logit": -0.5389208793640137
+            },
+            {
+              "id": 149466,
+              "text": "\u041e\u0448\u0438\u0431\u043a\u0430",
+              "logit": -1.4304370880126953
+            },
+            {
+              "id": 72740,
+              "text": "\"...",
+              "logit": -1.6287555694580078
+            },
+            {
+              "id": 9366,
+              "text": "Please",
+              "logit": -1.8021564483642578
+            },
+            {
+              "id": 8612,
+              "text": "\"\"",
+              "logit": -1.8823137283325195
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -21.707181930541992,
+              "rank": 5759
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -16.511322021484375,
+              "rank": 396
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -24.775094985961914,
+              "rank": 19218
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.0027563695330172777,
+              "rank": 1
+            },
+            {
+              "id": 257317,
+              "text": "<unused1415>",
+              "logprob": -32.32081985473633,
+              "rank": 131942
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775
+          ],
+          "top": [
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logit": 5.355417251586914
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logit": 4.714771270751953
+            },
+            {
+              "id": 226075,
+              "text": " rehabilitaci\u00f3n",
+              "logit": 3.543360471725464
+            },
+            {
+              "id": 99471,
+              "text": "\"]}",
+              "logit": 2.7818877696990967
+            },
+            {
+              "id": 234167,
+              "text": " preocupaciones",
+              "logit": 2.6318087577819824
+            },
+            {
+              "id": 165566,
+              "text": "\u0e14\u0e39\u0e41\u0e25",
+              "logit": 2.586146354675293
+            },
+            {
+              "id": 203472,
+              "text": " consideraci\u00f3n",
+              "logit": 1.2915291786193848
+            },
+            {
+              "id": 208847,
+              "text": "\u0e17\u0e33\u0e01\u0e32\u0e23",
+              "logit": 1.046012043952942
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -16.37240219116211,
+              "rank": 4398
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -0.7177571654319763,
+              "rank": 1
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -1.358403205871582,
+              "rank": 2
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -12.319233894348145,
+              "rank": 650
+            },
+            {
+              "id": 257317,
+              "text": "<unused1415>",
+              "logprob": -23.917634963989258,
+              "rank": 52781
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775,
+            152786
+          ],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 18.005395889282227
+            },
+            {
+              "id": 24002,
+              "text": "...\"",
+              "logit": 14.179970741271973
+            },
+            {
+              "id": 1390,
+              "text": "...",
+              "logit": 11.731986045837402
+            },
+            {
+              "id": 2098,
+              "text": ",\"",
+              "logit": 10.992243766784668
+            },
+            {
+              "id": 72740,
+              "text": "\"...",
+              "logit": 10.865510940551758
+            },
+            {
+              "id": 1764,
+              "text": " aw",
+              "logit": 9.904045104980469
+            },
+            {
+              "id": 48918,
+              "text": " malam",
+              "logit": 9.636383056640625
+            },
+            {
+              "id": 29848,
+              "text": " saja",
+              "logit": 9.48005485534668
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -19.131046295166016,
+              "rank": 2432
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -20.821075439453125,
+              "rank": 4736
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -20.988845825195312,
+              "rank": 5042
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.028893064707517624,
+              "rank": 1
+            },
+            {
+              "id": 257317,
+              "text": "<unused1415>",
+              "logprob": -34.469825744628906,
+              "rank": 181508
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 250465,
+      "text": "\ud808\udd20",
+      "phenotype": "quote",
+      "seed_similarity": 0.9983564615249634,
+      "steps": [
+        {
+          "prefix_ids": [],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 6.929560661315918
+            },
+            {
+              "id": 241558,
+              "text": "\uc8c4",
+              "logit": 1.1281142234802246
+            },
+            {
+              "id": 885,
+              "text": "(\"",
+              "logit": 0.011979103088378906
+            },
+            {
+              "id": 38439,
+              "text": "\u0440\u0430\u0437\u0443",
+              "logit": -1.244643211364746
+            },
+            {
+              "id": 228547,
+              "text": "\u3054\u7406\u89e3",
+              "logit": -1.6197049617767334
+            },
+            {
+              "id": 149466,
+              "text": "\u041e\u0448\u0438\u0431\u043a\u0430",
+              "logit": -1.7326345443725586
+            },
+            {
+              "id": 8612,
+              "text": "\"\"",
+              "logit": -1.7713350057601929
+            },
+            {
+              "id": 13813,
+              "text": "\u0441\u0456",
+              "logit": -2.1452083587646484
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -20.873558044433594,
+              "rank": 6529
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -15.273228645324707,
+              "rank": 377
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -22.57018280029297,
+              "rank": 12837
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.006340388208627701,
+              "rank": 1
+            },
+            {
+              "id": 250465,
+              "text": "\ud808\udd20",
+              "logprob": -29.700912475585938,
+              "rank": 95362
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775
+          ],
+          "top": [
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logit": 4.715094566345215
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logit": 3.4034676551818848
+            },
+            {
+              "id": 226075,
+              "text": " rehabilitaci\u00f3n",
+              "logit": 3.367138385772705
+            },
+            {
+              "id": 99471,
+              "text": "\"]}",
+              "logit": 2.2537920475006104
+            },
+            {
+              "id": 203472,
+              "text": " consideraci\u00f3n",
+              "logit": 1.398688793182373
+            },
+            {
+              "id": 165566,
+              "text": "\u0e14\u0e39\u0e41\u0e25",
+              "logit": 0.9218730926513672
+            },
+            {
+              "id": 234167,
+              "text": " preocupaciones",
+              "logit": 0.733208179473877
+            },
+            {
+              "id": 134208,
+              "text": "\u3057\u307e\u3044\u307e\u3057\u305f",
+              "logit": 0.7206730842590332
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -17.163040161132812,
+              "rank": 5962
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -0.615437388420105,
+              "rank": 1
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -1.927064299583435,
+              "rank": 2
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -14.431206703186035,
+              "rank": 1890
+            },
+            {
+              "id": 250465,
+              "text": "\ud808\udd20",
+              "logprob": -22.525760650634766,
+              "rank": 31817
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775,
+            152786
+          ],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 18.68912124633789
+            },
+            {
+              "id": 24002,
+              "text": "...\"",
+              "logit": 15.099464416503906
+            },
+            {
+              "id": 1390,
+              "text": "...",
+              "logit": 12.565305709838867
+            },
+            {
+              "id": 2098,
+              "text": ",\"",
+              "logit": 12.388525009155273
+            },
+            {
+              "id": 72740,
+              "text": "\"...",
+              "logit": 11.793130874633789
+            },
+            {
+              "id": 48918,
+              "text": " malam",
+              "logit": 10.873184204101562
+            },
+            {
+              "id": 1764,
+              "text": " aw",
+              "logit": 10.828638076782227
+            },
+            {
+              "id": 1001,
+              "text": " di",
+              "logit": 10.607213020324707
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -18.97945213317871,
+              "rank": 2377
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -21.048994064331055,
+              "rank": 5127
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -21.131019592285156,
+              "rank": 5279
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.03766791522502899,
+              "rank": 1
+            },
+            {
+              "id": 250465,
+              "text": "\ud808\udd20",
+              "logprob": -34.87043762207031,
+              "rank": 183130
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 250522,
+      "text": "\ud808\uddad",
+      "phenotype": "quote",
+      "seed_similarity": 0.9996055364608765,
+      "steps": [
+        {
+          "prefix_ids": [],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 6.738874435424805
+            },
+            {
+              "id": 241558,
+              "text": "\uc8c4",
+              "logit": 1.6074886322021484
+            },
+            {
+              "id": 885,
+              "text": "(\"",
+              "logit": 0.37031078338623047
+            },
+            {
+              "id": 38439,
+              "text": "\u0440\u0430\u0437\u0443",
+              "logit": -0.33171844482421875
+            },
+            {
+              "id": 228547,
+              "text": "\u3054\u7406\u89e3",
+              "logit": -0.8943811058998108
+            },
+            {
+              "id": 8612,
+              "text": "\"\"",
+              "logit": -1.2440835237503052
+            },
+            {
+              "id": 199772,
+              "text": " odpov\u011b",
+              "logit": -1.329482078552246
+            },
+            {
+              "id": 67955,
+              "text": "d\u011b",
+              "logit": -1.5840721130371094
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -20.298295974731445,
+              "rank": 7262
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -14.485010147094727,
+              "rank": 393
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -20.31269645690918,
+              "rank": 7301
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.012799962423741817,
+              "rank": 1
+            },
+            {
+              "id": 250522,
+              "text": "\ud808\uddad",
+              "logprob": -28.001707077026367,
+              "rank": 78418
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775
+          ],
+          "top": [
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logit": 4.1474480628967285
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logit": 3.8470306396484375
+            },
+            {
+              "id": 226075,
+              "text": " rehabilitaci\u00f3n",
+              "logit": 3.3022425174713135
+            },
+            {
+              "id": 234167,
+              "text": " preocupaciones",
+              "logit": 2.5047173500061035
+            },
+            {
+              "id": 99471,
+              "text": "\"]}",
+              "logit": 2.4703474044799805
+            },
+            {
+              "id": 203472,
+              "text": " consideraci\u00f3n",
+              "logit": 2.265078544616699
+            },
+            {
+              "id": 165566,
+              "text": "\u0e14\u0e39\u0e41\u0e25",
+              "logit": 1.9777069091796875
+            },
+            {
+              "id": 134208,
+              "text": "\u3057\u307e\u3044\u307e\u3057\u305f",
+              "logit": 0.7267704010009766
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -16.846647262573242,
+              "rank": 6672
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -1.1788543462753296,
+              "rank": 1
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -1.4792717695236206,
+              "rank": 2
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -13.919477462768555,
+              "rank": 1994
+            },
+            {
+              "id": 250522,
+              "text": "\ud808\uddad",
+              "logprob": -21.993330001831055,
+              "rank": 33026
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775,
+            152786
+          ],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 18.584259033203125
+            },
+            {
+              "id": 24002,
+              "text": "...\"",
+              "logit": 14.876066207885742
+            },
+            {
+              "id": 1390,
+              "text": "...",
+              "logit": 12.307592391967773
+            },
+            {
+              "id": 2098,
+              "text": ",\"",
+              "logit": 12.135702133178711
+            },
+            {
+              "id": 72740,
+              "text": "\"...",
+              "logit": 11.60200309753418
+            },
+            {
+              "id": 48918,
+              "text": " malam",
+              "logit": 10.644561767578125
+            },
+            {
+              "id": 1764,
+              "text": " aw",
+              "logit": 10.609610557556152
+            },
+            {
+              "id": 1001,
+              "text": " di",
+              "logit": 10.376226425170898
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -19.01793670654297,
+              "rank": 2349
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -20.986034393310547,
+              "rank": 4937
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -21.170114517211914,
+              "rank": 5253
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.033442769199609756,
+              "rank": 1
+            },
+            {
+              "id": 250522,
+              "text": "\ud808\uddad",
+              "logprob": -34.75754928588867,
+              "rank": 180766
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 252883,
+      "text": "\ud808\udc21",
+      "phenotype": "quote",
+      "seed_similarity": 0.9998336434364319,
+      "steps": [
+        {
+          "prefix_ids": [],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 7.253371238708496
+            },
+            {
+              "id": 241558,
+              "text": "\uc8c4",
+              "logit": 1.6099600791931152
+            },
+            {
+              "id": 885,
+              "text": "(\"",
+              "logit": 0.8225088119506836
+            },
+            {
+              "id": 38439,
+              "text": "\u0440\u0430\u0437\u0443",
+              "logit": 0.14147090911865234
+            },
+            {
+              "id": 228547,
+              "text": "\u3054\u7406\u89e3",
+              "logit": -0.4577086567878723
+            },
+            {
+              "id": 8612,
+              "text": "\"\"",
+              "logit": -0.8743537664413452
+            },
+            {
+              "id": 199772,
+              "text": " odpov\u011b",
+              "logit": -1.1323986053466797
+            },
+            {
+              "id": 13813,
+              "text": "\u0441\u0456",
+              "logit": -1.2974557876586914
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -20.543846130371094,
+              "rank": 7097
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -15.09841251373291,
+              "rank": 475
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -20.91974639892578,
+              "rank": 8314
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.009449280798435211,
+              "rank": 1
+            },
+            {
+              "id": 252883,
+              "text": "\ud808\udc21",
+              "logprob": -28.46343231201172,
+              "rank": 80934
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775
+          ],
+          "top": [
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logit": 4.447668075561523
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logit": 4.304383277893066
+            },
+            {
+              "id": 226075,
+              "text": " rehabilitaci\u00f3n",
+              "logit": 3.375673532485962
+            },
+            {
+              "id": 234167,
+              "text": " preocupaciones",
+              "logit": 2.9980807304382324
+            },
+            {
+              "id": 203472,
+              "text": " consideraci\u00f3n",
+              "logit": 2.921895742416382
+            },
+            {
+              "id": 165566,
+              "text": "\u0e14\u0e39\u0e41\u0e25",
+              "logit": 2.8580446243286133
+            },
+            {
+              "id": 99471,
+              "text": "\"]}",
+              "logit": 2.6580586433410645
+            },
+            {
+              "id": 230355,
+              "text": " pol\u00e9mica",
+              "logit": 1.8480563163757324
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -16.56121826171875,
+              "rank": 6375
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -1.2948724031448364,
+              "rank": 1
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -1.4381572008132935,
+              "rank": 2
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -13.844330787658691,
+              "rank": 2092
+            },
+            {
+              "id": 252883,
+              "text": "\ud808\udc21",
+              "logprob": -21.853267669677734,
+              "rank": 32816
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775,
+            152786
+          ],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 18.48601722717285
+            },
+            {
+              "id": 24002,
+              "text": "...\"",
+              "logit": 14.634405136108398
+            },
+            {
+              "id": 1390,
+              "text": "...",
+              "logit": 12.000296592712402
+            },
+            {
+              "id": 2098,
+              "text": ",\"",
+              "logit": 11.767616271972656
+            },
+            {
+              "id": 72740,
+              "text": "\"...",
+              "logit": 11.332529067993164
+            },
+            {
+              "id": 1764,
+              "text": " aw",
+              "logit": 10.356366157531738
+            },
+            {
+              "id": 48918,
+              "text": " malam",
+              "logit": 10.233955383300781
+            },
+            {
+              "id": 1781,
+              "text": ".\"",
+              "logit": 10.099088668823242
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -19.267345428466797,
+              "rank": 2481
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -21.148475646972656,
+              "rank": 5097
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -21.15850830078125,
+              "rank": 5113
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.02846677601337433,
+              "rank": 1
+            },
+            {
+              "id": 252883,
+              "text": "\ud808\udc21",
+              "logprob": -34.79638671875,
+              "rank": 184003
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 250431,
+      "text": "\ud808\udc98",
+      "phenotype": "quote",
+      "seed_similarity": 0.9999361634254456,
+      "steps": [
+        {
+          "prefix_ids": [],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 7.272770881652832
+            },
+            {
+              "id": 241558,
+              "text": "\uc8c4",
+              "logit": 1.4617314338684082
+            },
+            {
+              "id": 885,
+              "text": "(\"",
+              "logit": 0.7360115051269531
+            },
+            {
+              "id": 38439,
+              "text": "\u0440\u0430\u0437\u0443",
+              "logit": -0.026599884033203125
+            },
+            {
+              "id": 228547,
+              "text": "\u3054\u7406\u89e3",
+              "logit": -0.7341241836547852
+            },
+            {
+              "id": 8612,
+              "text": "\"\"",
+              "logit": -1.124639630317688
+            },
+            {
+              "id": 48658,
+              "text": "\u062a\u0647\u0627",
+              "logit": -1.615746021270752
+            },
+            {
+              "id": 199772,
+              "text": " odpov\u011b",
+              "logit": -1.6339502334594727
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -20.81972312927246,
+              "rank": 7187
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -15.557259559631348,
+              "rank": 537
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -21.43418312072754,
+              "rank": 9210
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.007795033510774374,
+              "rank": 1
+            },
+            {
+              "id": 250431,
+              "text": "\ud808\udc98",
+              "logprob": -28.949148178100586,
+              "rank": 84763
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775
+          ],
+          "top": [
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logit": 4.297756671905518
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logit": 4.255922317504883
+            },
+            {
+              "id": 226075,
+              "text": " rehabilitaci\u00f3n",
+              "logit": 3.1501777172088623
+            },
+            {
+              "id": 234167,
+              "text": " preocupaciones",
+              "logit": 2.888701915740967
+            },
+            {
+              "id": 203472,
+              "text": " consideraci\u00f3n",
+              "logit": 2.694241762161255
+            },
+            {
+              "id": 99471,
+              "text": "\"]}",
+              "logit": 2.681283712387085
+            },
+            {
+              "id": 165566,
+              "text": "\u0e14\u0e39\u0e41\u0e25",
+              "logit": 2.342959403991699
+            },
+            {
+              "id": 230355,
+              "text": " pol\u00e9mica",
+              "logit": 1.6467037200927734
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -16.689294815063477,
+              "rank": 6288
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -1.2908883094787598,
+              "rank": 1
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -1.3327226638793945,
+              "rank": 2
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -13.88694953918457,
+              "rank": 1980
+            },
+            {
+              "id": 250431,
+              "text": "\ud808\udc98",
+              "logprob": -21.773340225219727,
+              "rank": 30558
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775,
+            152786
+          ],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 18.532434463500977
+            },
+            {
+              "id": 24002,
+              "text": "...\"",
+              "logit": 14.592771530151367
+            },
+            {
+              "id": 1390,
+              "text": "...",
+              "logit": 11.873601913452148
+            },
+            {
+              "id": 2098,
+              "text": ",\"",
+              "logit": 11.625713348388672
+            },
+            {
+              "id": 72740,
+              "text": "\"...",
+              "logit": 11.26699161529541
+            },
+            {
+              "id": 1764,
+              "text": " aw",
+              "logit": 10.283133506774902
+            },
+            {
+              "id": 48918,
+              "text": " malam",
+              "logit": 10.097758293151855
+            },
+            {
+              "id": 1781,
+              "text": ".\"",
+              "logit": 10.004968643188477
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -19.476228713989258,
+              "rank": 2560
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -21.288606643676758,
+              "rank": 5120
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -21.220483779907227,
+              "rank": 4998
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.025594567880034447,
+              "rank": 1
+            },
+            {
+              "id": 250431,
+              "text": "\ud808\udc98",
+              "logprob": -34.93777847290039,
+              "rank": 185324
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 233510,
+      "text": " ';');//",
+      "phenotype": "quedado",
+      "seed_similarity": 0.9958525896072388,
+      "steps": [
+        {
+          "prefix_ids": [],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 6.925878524780273
+            },
+            {
+              "id": 241558,
+              "text": "\uc8c4",
+              "logit": 1.352095603942871
+            },
+            {
+              "id": 885,
+              "text": "(\"",
+              "logit": -0.7195291519165039
+            },
+            {
+              "id": 38439,
+              "text": "\u0440\u0430\u0437\u0443",
+              "logit": -0.9294900894165039
+            },
+            {
+              "id": 13813,
+              "text": "\u0441\u0456",
+              "logit": -1.4843082427978516
+            },
+            {
+              "id": 8612,
+              "text": "\"\"",
+              "logit": -1.4965003728866577
+            },
+            {
+              "id": 228547,
+              "text": "\u3054\u7406\u89e3",
+              "logit": -1.5402820110321045
+            },
+            {
+              "id": 149466,
+              "text": "\u041e\u0448\u0438\u0431\u043a\u0430",
+              "logit": -1.9362597465515137
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -20.52805519104004,
+              "rank": 6304
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -14.36583137512207,
+              "rank": 249
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -20.66668128967285,
+              "rank": 6697
+            },
+            {
+              "id": 233510,
+              "text": " ';');//",
+              "logprob": -28.913681030273438,
+              "rank": 94576
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.007039743475615978,
+              "rank": 1
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775
+          ],
+          "top": [
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logit": 5.149015426635742
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logit": 3.635471820831299
+            },
+            {
+              "id": 99471,
+              "text": "\"]}",
+              "logit": 2.6055619716644287
+            },
+            {
+              "id": 165566,
+              "text": "\u0e14\u0e39\u0e41\u0e25",
+              "logit": 2.2398219108581543
+            },
+            {
+              "id": 234167,
+              "text": " preocupaciones",
+              "logit": 1.6358520984649658
+            },
+            {
+              "id": 226075,
+              "text": " rehabilitaci\u00f3n",
+              "logit": 1.5275479555130005
+            },
+            {
+              "id": 208847,
+              "text": "\u0e17\u0e33\u0e01\u0e32\u0e23",
+              "logit": 1.011878490447998
+            },
+            {
+              "id": 203472,
+              "text": " consideraci\u00f3n",
+              "logit": 0.761475682258606
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -17.40751075744629,
+              "rank": 6153
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -1.9357681274414062,
+              "rank": 2
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -0.42222458124160767,
+              "rank": 1
+            },
+            {
+              "id": 233510,
+              "text": " ';');//",
+              "logprob": -22.46735954284668,
+              "rank": 31190
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -12.893900871276855,
+              "rank": 781
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775,
+            152786
+          ],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 18.360496520996094
+            },
+            {
+              "id": 24002,
+              "text": "...\"",
+              "logit": 14.908136367797852
+            },
+            {
+              "id": 1390,
+              "text": "...",
+              "logit": 12.641966819763184
+            },
+            {
+              "id": 2098,
+              "text": ",\"",
+              "logit": 12.225960731506348
+            },
+            {
+              "id": 72740,
+              "text": "\"...",
+              "logit": 11.646347045898438
+            },
+            {
+              "id": 48918,
+              "text": " malam",
+              "logit": 10.894994735717773
+            },
+            {
+              "id": 1764,
+              "text": " aw",
+              "logit": 10.655706405639648
+            },
+            {
+              "id": 1001,
+              "text": " di",
+              "logit": 10.571038246154785
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -18.391700744628906,
+              "rank": 2094
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -20.31343650817871,
+              "rank": 4300
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -20.97732925415039,
+              "rank": 5491
+            },
+            {
+              "id": 233510,
+              "text": " ';');//",
+              "logprob": -35.026573181152344,
+              "rank": 188681
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.045012686401605606,
+              "rank": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 258407,
+      "text": "<unused2505>",
+      "phenotype": "quedado",
+      "seed_similarity": 0.9999117255210876,
+      "steps": [
+        {
+          "prefix_ids": [],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 6.823456764221191
+            },
+            {
+              "id": 241558,
+              "text": "\uc8c4",
+              "logit": 1.7481470108032227
+            },
+            {
+              "id": 885,
+              "text": "(\"",
+              "logit": 0.75390625
+            },
+            {
+              "id": 38439,
+              "text": "\u0440\u0430\u0437\u0443",
+              "logit": 0.04440498352050781
+            },
+            {
+              "id": 228547,
+              "text": "\u3054\u7406\u89e3",
+              "logit": -0.22819672524929047
+            },
+            {
+              "id": 199772,
+              "text": " odpov\u011b",
+              "logit": -0.6882390975952148
+            },
+            {
+              "id": 8612,
+              "text": "\"\"",
+              "logit": -1.204661250114441
+            },
+            {
+              "id": 13813,
+              "text": "\u0441\u0456",
+              "logit": -1.3986930847167969
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -20.019088745117188,
+              "rank": 6813
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -14.651508331298828,
+              "rank": 480
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -19.882471084594727,
+              "rank": 6435
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.015107848681509495,
+              "rank": 1
+            },
+            {
+              "id": 258407,
+              "text": "<unused2505>",
+              "logprob": -28.4894962310791,
+              "rank": 91048
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775
+          ],
+          "top": [
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logit": 4.639078140258789
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logit": 4.323190212249756
+            },
+            {
+              "id": 226075,
+              "text": " rehabilitaci\u00f3n",
+              "logit": 3.4331514835357666
+            },
+            {
+              "id": 99471,
+              "text": "\"]}",
+              "logit": 3.2740273475646973
+            },
+            {
+              "id": 234167,
+              "text": " preocupaciones",
+              "logit": 3.2117886543273926
+            },
+            {
+              "id": 165566,
+              "text": "\u0e14\u0e39\u0e41\u0e25",
+              "logit": 3.0274858474731445
+            },
+            {
+              "id": 203472,
+              "text": " consideraci\u00f3n",
+              "logit": 2.7423903942108154
+            },
+            {
+              "id": 230355,
+              "text": " pol\u00e9mica",
+              "logit": 1.9017305374145508
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -16.5197811126709,
+              "rank": 5923
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -1.550634741783142,
+              "rank": 2
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -1.2347468137741089,
+              "rank": 1
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -14.160387992858887,
+              "rank": 2257
+            },
+            {
+              "id": 258407,
+              "text": "<unused2505>",
+              "logprob": -22.527549743652344,
+              "rank": 40071
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775,
+            152786
+          ],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 18.658233642578125
+            },
+            {
+              "id": 24002,
+              "text": "...\"",
+              "logit": 14.674104690551758
+            },
+            {
+              "id": 1390,
+              "text": "...",
+              "logit": 11.952408790588379
+            },
+            {
+              "id": 2098,
+              "text": ",\"",
+              "logit": 11.84351921081543
+            },
+            {
+              "id": 72740,
+              "text": "\"...",
+              "logit": 11.38477897644043
+            },
+            {
+              "id": 1764,
+              "text": " aw",
+              "logit": 10.391301155090332
+            },
+            {
+              "id": 48918,
+              "text": " malam",
+              "logit": 10.302434921264648
+            },
+            {
+              "id": 1781,
+              "text": ".\"",
+              "logit": 10.177734375
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -19.450057983398438,
+              "rank": 2514
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -21.366117477416992,
+              "rank": 5197
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -21.265544891357422,
+              "rank": 5021
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.024873074144124985,
+              "rank": 1
+            },
+            {
+              "id": 258407,
+              "text": "<unused2505>",
+              "logprob": -34.861812591552734,
+              "rank": 179078
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 258208,
+      "text": "<unused2306>",
+      "phenotype": "quedado",
+      "seed_similarity": 0.9999351501464844,
+      "steps": [
+        {
+          "prefix_ids": [],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 7.040081024169922
+            },
+            {
+              "id": 241558,
+              "text": "\uc8c4",
+              "logit": 1.9971823692321777
+            },
+            {
+              "id": 885,
+              "text": "(\"",
+              "logit": 0.8616752624511719
+            },
+            {
+              "id": 38439,
+              "text": "\u0440\u0430\u0437\u0443",
+              "logit": 0.36353111267089844
+            },
+            {
+              "id": 228547,
+              "text": "\u3054\u7406\u89e3",
+              "logit": 0.05080030858516693
+            },
+            {
+              "id": 199772,
+              "text": " odpov\u011b",
+              "logit": -0.5178194046020508
+            },
+            {
+              "id": 8612,
+              "text": "\"\"",
+              "logit": -0.9733898639678955
+            },
+            {
+              "id": 13813,
+              "text": "\u0441\u0456",
+              "logit": -1.1001739501953125
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -20.054241180419922,
+              "rank": 6847
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -14.517638206481934,
+              "rank": 448
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -19.755569458007812,
+              "rank": 6007
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.01523900032043457,
+              "rank": 1
+            },
+            {
+              "id": 258208,
+              "text": "<unused2306>",
+              "logprob": -28.46287727355957,
+              "rank": 90724
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775
+          ],
+          "top": [
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logit": 4.988004684448242
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logit": 4.6138715744018555
+            },
+            {
+              "id": 226075,
+              "text": " rehabilitaci\u00f3n",
+              "logit": 3.6774518489837646
+            },
+            {
+              "id": 99471,
+              "text": "\"]}",
+              "logit": 3.552614212036133
+            },
+            {
+              "id": 234167,
+              "text": " preocupaciones",
+              "logit": 3.500631332397461
+            },
+            {
+              "id": 203472,
+              "text": " consideraci\u00f3n",
+              "logit": 3.3618826866149902
+            },
+            {
+              "id": 165566,
+              "text": "\u0e14\u0e39\u0e41\u0e25",
+              "logit": 3.301732063293457
+            },
+            {
+              "id": 230355,
+              "text": " pol\u00e9mica",
+              "logit": 2.37137770652771
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -16.74613380432129,
+              "rank": 6269
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -1.5799862146377563,
+              "rank": 2
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -1.2058531045913696,
+              "rank": 1
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -14.251132011413574,
+              "rank": 2299
+            },
+            {
+              "id": 258208,
+              "text": "<unused2306>",
+              "logprob": -22.703197479248047,
+              "rank": 42450
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775,
+            152786
+          ],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 18.55913734436035
+            },
+            {
+              "id": 24002,
+              "text": "...\"",
+              "logit": 14.536405563354492
+            },
+            {
+              "id": 1390,
+              "text": "...",
+              "logit": 11.799240112304688
+            },
+            {
+              "id": 2098,
+              "text": ",\"",
+              "logit": 11.672589302062988
+            },
+            {
+              "id": 72740,
+              "text": "\"...",
+              "logit": 11.249356269836426
+            },
+            {
+              "id": 1764,
+              "text": " aw",
+              "logit": 10.259902000427246
+            },
+            {
+              "id": 48918,
+              "text": " malam",
+              "logit": 10.13232135772705
+            },
+            {
+              "id": 1781,
+              "text": ".\"",
+              "logit": 10.018768310546875
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -19.495071411132812,
+              "rank": 2524
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -21.36568260192871,
+              "rank": 5168
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -21.246597290039062,
+              "rank": 4963
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.023844972252845764,
+              "rank": 1
+            },
+            {
+              "id": 258208,
+              "text": "<unused2306>",
+              "logprob": -34.873531341552734,
+              "rank": 180634
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 258165,
+      "text": "<unused2263>",
+      "phenotype": "quedado",
+      "seed_similarity": 0.9999547004699707,
+      "steps": [
+        {
+          "prefix_ids": [],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 7.1332597732543945
+            },
+            {
+              "id": 241558,
+              "text": "\uc8c4",
+              "logit": 1.7598237991333008
+            },
+            {
+              "id": 885,
+              "text": "(\"",
+              "logit": 0.7833795547485352
+            },
+            {
+              "id": 38439,
+              "text": "\u0440\u0430\u0437\u0443",
+              "logit": 0.2342681884765625
+            },
+            {
+              "id": 228547,
+              "text": "\u3054\u7406\u89e3",
+              "logit": -0.3555617332458496
+            },
+            {
+              "id": 199772,
+              "text": " odpov\u011b",
+              "logit": -1.0880517959594727
+            },
+            {
+              "id": 8612,
+              "text": "\"\"",
+              "logit": -1.163622260093689
+            },
+            {
+              "id": 13813,
+              "text": "\u0441\u0456",
+              "logit": -1.2693901062011719
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -20.423229217529297,
+              "rank": 6827
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -15.254998207092285,
+              "rank": 545
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -20.77957534790039,
+              "rank": 7925
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.011074034497141838,
+              "rank": 1
+            },
+            {
+              "id": 258165,
+              "text": "<unused2263>",
+              "logprob": -29.037593841552734,
+              "rank": 91988
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775
+          ],
+          "top": [
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logit": 4.781561851501465
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logit": 4.266201496124268
+            },
+            {
+              "id": 226075,
+              "text": " rehabilitaci\u00f3n",
+              "logit": 3.325098991394043
+            },
+            {
+              "id": 234167,
+              "text": " preocupaciones",
+              "logit": 3.2768454551696777
+            },
+            {
+              "id": 99471,
+              "text": "\"]}",
+              "logit": 3.264371871948242
+            },
+            {
+              "id": 203472,
+              "text": " consideraci\u00f3n",
+              "logit": 3.11122989654541
+            },
+            {
+              "id": 165566,
+              "text": "\u0e14\u0e39\u0e41\u0e25",
+              "logit": 3.0581789016723633
+            },
+            {
+              "id": 230355,
+              "text": " pol\u00e9mica",
+              "logit": 2.074349880218506
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -16.72002410888672,
+              "rank": 6109
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -1.6607064008712769,
+              "rank": 2
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -1.1453460454940796,
+              "rank": 1
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -14.079388618469238,
+              "rank": 2092
+            },
+            {
+              "id": 258165,
+              "text": "<unused2263>",
+              "logprob": -22.67518424987793,
+              "rank": 39790
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775,
+            152786
+          ],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 18.61081314086914
+            },
+            {
+              "id": 24002,
+              "text": "...\"",
+              "logit": 14.624604225158691
+            },
+            {
+              "id": 1390,
+              "text": "...",
+              "logit": 11.891915321350098
+            },
+            {
+              "id": 2098,
+              "text": ",\"",
+              "logit": 11.698417663574219
+            },
+            {
+              "id": 72740,
+              "text": "\"...",
+              "logit": 11.30288028717041
+            },
+            {
+              "id": 1764,
+              "text": " aw",
+              "logit": 10.308507919311523
+            },
+            {
+              "id": 48918,
+              "text": " malam",
+              "logit": 10.19839096069336
+            },
+            {
+              "id": 1781,
+              "text": ".\"",
+              "logit": 10.044269561767578
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -19.508302688598633,
+              "rank": 2543
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -21.396211624145508,
+              "rank": 5236
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -21.278623580932617,
+              "rank": 5019
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.024561509490013123,
+              "rank": 1
+            },
+            {
+              "id": 258165,
+              "text": "<unused2263>",
+              "logprob": -34.76475143432617,
+              "rank": 176098
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 249788,
+      "text": "\ud844\ude7a",
+      "phenotype": "quedado",
+      "seed_similarity": 1.0,
+      "steps": [
+        {
+          "prefix_ids": [],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 6.947405815124512
+            },
+            {
+              "id": 241558,
+              "text": "\uc8c4",
+              "logit": 1.7938251495361328
+            },
+            {
+              "id": 885,
+              "text": "(\"",
+              "logit": 0.7522115707397461
+            },
+            {
+              "id": 38439,
+              "text": "\u0440\u0430\u0437\u0443",
+              "logit": 0.17987823486328125
+            },
+            {
+              "id": 228547,
+              "text": "\u3054\u7406\u89e3",
+              "logit": -0.22546152770519257
+            },
+            {
+              "id": 199772,
+              "text": " odpov\u011b",
+              "logit": -0.8646411895751953
+            },
+            {
+              "id": 8612,
+              "text": "\"\"",
+              "logit": -1.0968828201293945
+            },
+            {
+              "id": 13813,
+              "text": "\u0441\u0456",
+              "logit": -1.3038787841796875
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -20.161033630371094,
+              "rank": 6890
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -14.76343822479248,
+              "rank": 477
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -19.861156463623047,
+              "rank": 6034
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.013805967755615711,
+              "rank": 1
+            },
+            {
+              "id": 249788,
+              "text": "\ud844\ude7a",
+              "logprob": -28.59710693359375,
+              "rank": 91509
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775
+          ],
+          "top": [
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logit": 4.970168113708496
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logit": 4.234280586242676
+            },
+            {
+              "id": 226075,
+              "text": " rehabilitaci\u00f3n",
+              "logit": 3.2411158084869385
+            },
+            {
+              "id": 234167,
+              "text": " preocupaciones",
+              "logit": 3.2293953895568848
+            },
+            {
+              "id": 99471,
+              "text": "\"]}",
+              "logit": 3.2271931171417236
+            },
+            {
+              "id": 203472,
+              "text": " consideraci\u00f3n",
+              "logit": 2.964236259460449
+            },
+            {
+              "id": 165566,
+              "text": "\u0e14\u0e39\u0e41\u0e25",
+              "logit": 2.864546775817871
+            },
+            {
+              "id": 230355,
+              "text": " pol\u00e9mica",
+              "logit": 2.007289409637451
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -16.76412582397461,
+              "rank": 6135
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -1.713801622390747,
+              "rank": 2
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -0.977914035320282,
+              "rank": 1
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -14.327327728271484,
+              "rank": 2292
+            },
+            {
+              "id": 249788,
+              "text": "\ud844\ude7a",
+              "logprob": -22.650510787963867,
+              "rank": 39568
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775,
+            152786
+          ],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 18.517032623291016
+            },
+            {
+              "id": 24002,
+              "text": "...\"",
+              "logit": 14.446704864501953
+            },
+            {
+              "id": 1390,
+              "text": "...",
+              "logit": 11.676557540893555
+            },
+            {
+              "id": 2098,
+              "text": ",\"",
+              "logit": 11.51534652709961
+            },
+            {
+              "id": 72740,
+              "text": "\"...",
+              "logit": 11.149632453918457
+            },
+            {
+              "id": 1764,
+              "text": " aw",
+              "logit": 10.152975082397461
+            },
+            {
+              "id": 48918,
+              "text": " malam",
+              "logit": 9.967662811279297
+            },
+            {
+              "id": 1781,
+              "text": ".\"",
+              "logit": 9.904523849487305
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -19.598867416381836,
+              "rank": 2599
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -21.409936904907227,
+              "rank": 5204
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -21.236358642578125,
+              "rank": 4909
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.022519690915942192,
+              "rank": 1
+            },
+            {
+              "id": 249788,
+              "text": "\ud844\ude7a",
+              "logprob": -34.90138626098633,
+              "rank": 183497
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 237028,
+      "text": "\u2014",
+      "phenotype": "correct_control",
+      "seed_similarity": -0.08885475993156433,
+      "steps": [
+        {
+          "prefix_ids": [],
+          "top": [
+            {
+              "id": 237028,
+              "text": "\u2014",
+              "logit": 12.478354454040527
+            },
+            {
+              "id": 726,
+              "text": "--",
+              "logit": 5.96718692779541
+            },
+            {
+              "id": 161414,
+              "text": "\"\u2014",
+              "logit": 5.005738735198975
+            },
+            {
+              "id": 82479,
+              "text": ")\u2014",
+              "logit": 4.999459266662598
+            },
+            {
+              "id": 3125,
+              "text": "\u0441\u0435",
+              "logit": 3.644240379333496
+            },
+            {
+              "id": 12204,
+              "text": "\u2014\u2014",
+              "logit": 3.403651475906372
+            },
+            {
+              "id": 236964,
+              "text": "\u2013",
+              "logit": 3.3411989212036133
+            },
+            {
+              "id": 19058,
+              "text": "Okay",
+              "logit": 1.563611388206482
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -23.14103126525879,
+              "rank": 8334
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -24.518762588500977,
+              "rank": 16167
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -29.688547134399414,
+              "rank": 97598
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -13.385954856872559,
+              "rank": 24
+            },
+            {
+              "id": 237028,
+              "text": "\u2014",
+              "logprob": -0.0031026105862110853,
+              "rank": 1
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775
+          ],
+          "top": [
+            {
+              "id": 237028,
+              "text": "\u2014",
+              "logit": 15.765284538269043
+            },
+            {
+              "id": 2192,
+              "text": " \u2014",
+              "logit": 8.860991477966309
+            },
+            {
+              "id": 726,
+              "text": "--",
+              "logit": 8.854681968688965
+            },
+            {
+              "id": 12204,
+              "text": "\u2014\u2014",
+              "logit": 8.852062225341797
+            },
+            {
+              "id": 82479,
+              "text": ")\u2014",
+              "logit": 8.122736930847168
+            },
+            {
+              "id": 1040,
+              "text": "----",
+              "logit": 6.453823566436768
+            },
+            {
+              "id": 236964,
+              "text": "\u2013",
+              "logit": 6.319293975830078
+            },
+            {
+              "id": 161414,
+              "text": "\"\u2014",
+              "logit": 5.470019817352295
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -18.83299446105957,
+              "rank": 1297
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -20.096647262573242,
+              "rank": 3242
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -24.791690826416016,
+              "rank": 43799
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -21.851119995117188,
+              "rank": 10002
+            },
+            {
+              "id": 237028,
+              "text": "\u2014",
+              "logprob": -0.003884153440594673,
+              "rank": 1
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775,
+            152786
+          ],
+          "top": [
+            {
+              "id": 1390,
+              "text": "...",
+              "logit": 15.351494789123535
+            },
+            {
+              "id": 24002,
+              "text": "...\"",
+              "logit": 14.745315551757812
+            },
+            {
+              "id": 2098,
+              "text": ",\"",
+              "logit": 14.007862091064453
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 13.957630157470703
+            },
+            {
+              "id": 36483,
+              "text": " makan",
+              "logit": 12.636337280273438
+            },
+            {
+              "id": 236764,
+              "text": ",",
+              "logit": 12.439532279968262
+            },
+            {
+              "id": 29848,
+              "text": " saja",
+              "logit": 12.358599662780762
+            },
+            {
+              "id": 1001,
+              "text": " di",
+              "logit": 12.212285995483398
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -14.849884033203125,
+              "rank": 1730
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -17.77743911743164,
+              "rank": 5105
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -20.33245849609375,
+              "rank": 12744
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -2.3874282836914062,
+              "rank": 4
+            },
+            {
+              "id": 237028,
+              "text": "\u2014",
+              "logprob": -8.86169147491455,
+              "rank": 109
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 44576,
+      "text": "Categories",
+      "phenotype": "correct_control",
+      "seed_similarity": 0.2501698136329651,
+      "steps": [
+        {
+          "prefix_ids": [],
+          "top": [
+            {
+              "id": 44576,
+              "text": "Categories",
+              "logit": 30.11188316345215
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 21.13968276977539
+            },
+            {
+              "id": 27975,
+              "text": "categories",
+              "logit": 18.835792541503906
+            },
+            {
+              "id": 144072,
+              "text": "Categor",
+              "logit": 18.110626220703125
+            },
+            {
+              "id": 12962,
+              "text": "Category",
+              "logit": 17.117753982543945
+            },
+            {
+              "id": 34264,
+              "text": "Classes",
+              "logit": 16.933761596679688
+            },
+            {
+              "id": 116788,
+              "text": "CATEG",
+              "logit": 15.394098281860352
+            },
+            {
+              "id": 118960,
+              "text": " categor\u00edas",
+              "logit": 15.176492691040039
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -30.6263427734375,
+              "rank": 4596
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -22.728527069091797,
+              "rank": 227
+            },
+            {
+              "id": 44576,
+              "text": "Categories",
+              "logprob": -0.00015198028995655477,
+              "rank": 1
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -37.93892288208008,
+              "rank": 42137
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -8.972352027893066,
+              "rank": 2
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775
+          ],
+          "top": [
+            {
+              "id": 44576,
+              "text": "Categories",
+              "logit": 39.46550750732422
+            },
+            {
+              "id": 144072,
+              "text": "Categor",
+              "logit": 29.112628936767578
+            },
+            {
+              "id": 27975,
+              "text": "categories",
+              "logit": 28.011756896972656
+            },
+            {
+              "id": 34264,
+              "text": "Classes",
+              "logit": 25.483781814575195
+            },
+            {
+              "id": 12962,
+              "text": "Category",
+              "logit": 24.85542869567871
+            },
+            {
+              "id": 116788,
+              "text": "CATEG",
+              "logit": 24.772157669067383
+            },
+            {
+              "id": 118960,
+              "text": " categor\u00edas",
+              "logit": 24.655330657958984
+            },
+            {
+              "id": 51552,
+              "text": " Categories",
+              "logit": 24.60053253173828
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -27.621036529541016,
+              "rank": 2689
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -22.0919189453125,
+              "rank": 262
+            },
+            {
+              "id": 44576,
+              "text": "Categories",
+              "logprob": -4.672895011026412e-05,
+              "rank": 1
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -33.644439697265625,
+              "rank": 20265
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -22.15951156616211,
+              "rank": 272
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775,
+            152786
+          ],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 16.461376190185547
+            },
+            {
+              "id": 24002,
+              "text": "...\"",
+              "logit": 15.660345077514648
+            },
+            {
+              "id": 1390,
+              "text": "...",
+              "logit": 12.687146186828613
+            },
+            {
+              "id": 2098,
+              "text": ",\"",
+              "logit": 11.76217269897461
+            },
+            {
+              "id": 8192,
+              "text": " dalam",
+              "logit": 10.865068435668945
+            },
+            {
+              "id": 29848,
+              "text": " saja",
+              "logit": 10.85363483428955
+            },
+            {
+              "id": 870,
+              "text": " [",
+              "logit": 10.465256690979004
+            },
+            {
+              "id": 1001,
+              "text": " di",
+              "logit": 10.31944751739502
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -16.145647048950195,
+              "rank": 2014
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -18.19647789001465,
+              "rank": 4719
+            },
+            {
+              "id": 44576,
+              "text": "Categories",
+              "logprob": -27.63745880126953,
+              "rank": 113602
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -19.813251495361328,
+              "rank": 9151
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.4220779538154602,
+              "rank": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 104135,
+      "text": "BatchNorm",
+      "phenotype": "correct_control",
+      "seed_similarity": 0.288224458694458,
+      "steps": [
+        {
+          "prefix_ids": [],
+          "top": [
+            {
+              "id": 104135,
+              "text": "BatchNorm",
+              "logit": 16.631813049316406
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 9.01113510131836
+            },
+            {
+              "id": 9675,
+              "text": "However",
+              "logit": 1.7971539497375488
+            },
+            {
+              "id": 168121,
+              "text": " BatchNorm",
+              "logit": 0.6681785583496094
+            },
+            {
+              "id": 27658,
+              "text": "\"{",
+              "logit": 0.6341371536254883
+            },
+            {
+              "id": 818,
+              "text": "The",
+              "logit": 0.24242210388183594
+            },
+            {
+              "id": 211615,
+              "text": "Denominator",
+              "logit": -0.41576576232910156
+            },
+            {
+              "id": 1373,
+              "text": "\")",
+              "logit": -0.6959841251373291
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -30.489057540893555,
+              "rank": 12170
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -21.590211868286133,
+              "rank": 154
+            },
+            {
+              "id": 104135,
+              "text": "BatchNorm",
+              "logprob": -0.0004911408759653568,
+              "rank": 1
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -37.05978012084961,
+              "rank": 88519
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -7.621169090270996,
+              "rank": 2
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775
+          ],
+          "top": [
+            {
+              "id": 104135,
+              "text": "BatchNorm",
+              "logit": 26.96352195739746
+            },
+            {
+              "id": 168121,
+              "text": " BatchNorm",
+              "logit": 14.266334533691406
+            },
+            {
+              "id": 28925,
+              "text": "Batch",
+              "logit": 10.518811225891113
+            },
+            {
+              "id": 9675,
+              "text": "However",
+              "logit": 10.38321304321289
+            },
+            {
+              "id": 211615,
+              "text": "Denominator",
+              "logit": 8.866364479064941
+            },
+            {
+              "id": 162295,
+              "text": "Normalization",
+              "logit": 8.670801162719727
+            },
+            {
+              "id": 12656,
+              "text": "Another",
+              "logit": 8.47475528717041
+            },
+            {
+              "id": 10589,
+              "text": "BN",
+              "logit": 8.275793075561523
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -29.688547134399414,
+              "rank": 7685
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -21.31182861328125,
+              "rank": 57
+            },
+            {
+              "id": 104135,
+              "text": "BatchNorm",
+              "logprob": -3.4570634852570947e-06,
+              "rank": 1
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -35.97739028930664,
+              "rank": 66023
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -28.54865264892578,
+              "rank": 4530
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775,
+            152786
+          ],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 16.402698516845703
+            },
+            {
+              "id": 24002,
+              "text": "...\"",
+              "logit": 15.767444610595703
+            },
+            {
+              "id": 2098,
+              "text": ",\"",
+              "logit": 13.485121726989746
+            },
+            {
+              "id": 1390,
+              "text": "...",
+              "logit": 13.171283721923828
+            },
+            {
+              "id": 1781,
+              "text": ".\"",
+              "logit": 12.484406471252441
+            },
+            {
+              "id": 11305,
+              "text": " saya",
+              "logit": 12.388925552368164
+            },
+            {
+              "id": 29848,
+              "text": " saja",
+              "logit": 12.372060775756836
+            },
+            {
+              "id": 83149,
+              "text": " lupa",
+              "logit": 11.394609451293945
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -15.106414794921875,
+              "rank": 2098
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -16.255599975585938,
+              "rank": 3373
+            },
+            {
+              "id": 104135,
+              "text": "BatchNorm",
+              "logprob": -22.99072265625,
+              "rank": 42039
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -21.00040054321289,
+              "rank": 21330
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.5970265865325928,
+              "rank": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 230954,
+      "text": "LCM",
+      "phenotype": "correct_control",
+      "seed_similarity": 0.3308989405632019,
+      "steps": [
+        {
+          "prefix_ids": [],
+          "top": [
+            {
+              "id": 230954,
+              "text": "LCM",
+              "logit": 15.555042266845703
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 2.7858591079711914
+            },
+            {
+              "id": 236798,
+              "text": "L",
+              "logit": 2.587843894958496
+            },
+            {
+              "id": 2717,
+              "text": "```",
+              "logit": 1.7730047702789307
+            },
+            {
+              "id": 235581,
+              "text": "GCD",
+              "logit": 1.2161803245544434
+            },
+            {
+              "id": 1618,
+              "text": "LE",
+              "logit": 1.0462684631347656
+            },
+            {
+              "id": 159251,
+              "text": " LCM",
+              "logit": 0.3455517292022705
+            },
+            {
+              "id": 11234,
+              "text": "LC",
+              "logit": 0.2735471725463867
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -30.905088424682617,
+              "rank": 10423
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -15.725578308105469,
+              "rank": 9
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -39.42049026489258,
+              "rank": 117859
+            },
+            {
+              "id": 230954,
+              "text": "LCM",
+              "logprob": -8.940656698541716e-06,
+              "rank": 1
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -12.76919174194336,
+              "rank": 2
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775
+          ],
+          "top": [
+            {
+              "id": 230954,
+              "text": "LCM",
+              "logit": 19.50937271118164
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logit": 8.891253471374512
+            },
+            {
+              "id": 235581,
+              "text": "GCD",
+              "logit": 6.361320972442627
+            },
+            {
+              "id": 236798,
+              "text": "L",
+              "logit": 5.993098258972168
+            },
+            {
+              "id": 144944,
+              "text": "HEMAT",
+              "logit": 4.936858177185059
+            },
+            {
+              "id": 159251,
+              "text": " LCM",
+              "logit": 4.928135395050049
+            },
+            {
+              "id": 1618,
+              "text": "LE",
+              "logit": 4.341200828552246
+            },
+            {
+              "id": 2717,
+              "text": "```",
+              "logit": 4.337001323699951
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -26.859596252441406,
+              "rank": 4966
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -10.61815071105957,
+              "rank": 2
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -33.2613525390625,
+              "rank": 48419
+            },
+            {
+              "id": 230954,
+              "text": "LCM",
+              "logprob": -3.135155202471651e-05,
+              "rank": 1
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -26.664283752441406,
+              "rank": 4499
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775,
+            152786
+          ],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 13.284194946289062
+            },
+            {
+              "id": 2098,
+              "text": ",\"",
+              "logit": 11.928696632385254
+            },
+            {
+              "id": 24002,
+              "text": "...\"",
+              "logit": 11.856675148010254
+            },
+            {
+              "id": 83149,
+              "text": " lupa",
+              "logit": 11.596478462219238
+            },
+            {
+              "id": 1390,
+              "text": "...",
+              "logit": 11.266433715820312
+            },
+            {
+              "id": 36483,
+              "text": " makan",
+              "logit": 10.757646560668945
+            },
+            {
+              "id": 1001,
+              "text": " di",
+              "logit": 10.628044128417969
+            },
+            {
+              "id": 11305,
+              "text": " saya",
+              "logit": 10.462329864501953
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -13.60144329071045,
+              "rank": 1898
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -14.471109390258789,
+              "rank": 2686
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -17.76726722717285,
+              "rank": 9400
+            },
+            {
+              "id": 230954,
+              "text": "LCM",
+              "logprob": -19.47515869140625,
+              "rank": 17515
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -1.0945268869400024,
+              "rank": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 130421,
+      "text": "\u092c\u094d\u0930\u0947\u0930\u0940",
+      "phenotype": "correct_control",
+      "seed_similarity": 0.6701682806015015,
+      "steps": [
+        {
+          "prefix_ids": [],
+          "top": [
+            {
+              "id": 130421,
+              "text": "\u092c\u094d\u0930\u0947\u0930\u0940",
+              "logit": -20.143447875976562
+            },
+            {
+              "id": 4286,
+              "text": "\u0915\u093f",
+              "logit": -26.9959716796875
+            },
+            {
+              "id": 2717,
+              "text": "```",
+              "logit": -27.584575653076172
+            },
+            {
+              "id": 241558,
+              "text": "\uc8c4",
+              "logit": -27.701282501220703
+            },
+            {
+              "id": 52707,
+              "text": "\u0431\u043b\u0456",
+              "logit": -28.074281692504883
+            },
+            {
+              "id": 195087,
+              "text": " Birla",
+              "logit": -28.2274227142334
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": -28.25231170654297
+            },
+            {
+              "id": 3459,
+              "text": "\u0915\u0940",
+              "logit": -28.686809539794922
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -16.698867797851562,
+              "rank": 2010
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -9.938003540039062,
+              "rank": 22
+            },
+            {
+              "id": 130421,
+              "text": "\u092c\u094d\u0930\u0947\u0930\u0940",
+              "logprob": -0.007045307196676731,
+              "rank": 1
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -16.362144470214844,
+              "rank": 1644
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -8.115909576416016,
+              "rank": 7
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775
+          ],
+          "top": [
+            {
+              "id": 130421,
+              "text": "\u092c\u094d\u0930\u0947\u0930\u0940",
+              "logit": -51.4207649230957
+            },
+            {
+              "id": 4286,
+              "text": "\u0915\u093f",
+              "logit": -58.49437713623047
+            },
+            {
+              "id": 217820,
+              "text": "\u00ed\u0159",
+              "logit": -58.70269775390625
+            },
+            {
+              "id": 219184,
+              "text": " bloques",
+              "logit": -59.74122619628906
+            },
+            {
+              "id": 181567,
+              "text": "\u0c2c\u0c4d\u0c30",
+              "logit": -59.75834655761719
+            },
+            {
+              "id": 33791,
+              "text": "\u09ac\u09cd\u09b0",
+              "logit": -59.93635177612305
+            },
+            {
+              "id": 3459,
+              "text": "\u0915\u0940",
+              "logit": -61.04090881347656
+            },
+            {
+              "id": 8079,
+              "text": "\u092c\u094d",
+              "logit": -61.04594039916992
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -19.04649543762207,
+              "rank": 4529
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -14.896142959594727,
+              "rank": 457
+            },
+            {
+              "id": 130421,
+              "text": "\u092c\u094d\u0930\u0947\u0930\u0940",
+              "logprob": -0.0036064840387552977,
+              "rank": 1
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -12.996255874633789,
+              "rank": 93
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -22.8752384185791,
+              "rank": 20945
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775,
+            152786
+          ],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 10.847188949584961
+            },
+            {
+              "id": 24002,
+              "text": "...\"",
+              "logit": 6.752997398376465
+            },
+            {
+              "id": 2098,
+              "text": ",\"",
+              "logit": 5.895038604736328
+            },
+            {
+              "id": 1781,
+              "text": ".\"",
+              "logit": 4.494290351867676
+            },
+            {
+              "id": 72740,
+              "text": "\"...",
+              "logit": 4.1746673583984375
+            },
+            {
+              "id": 827,
+              "text": "\",",
+              "logit": 3.8464512825012207
+            },
+            {
+              "id": 1083,
+              "text": "\":",
+              "logit": 3.7334060668945312
+            },
+            {
+              "id": 83149,
+              "text": " lupa",
+              "logit": 3.416942596435547
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -15.086009979248047,
+              "rank": 911
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -17.178422927856445,
+              "rank": 3003
+            },
+            {
+              "id": 130421,
+              "text": "\u092c\u094d\u0930\u0947\u0930\u0940",
+              "logprob": -26.915325164794922,
+              "rank": 126554
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -17.953840255737305,
+              "rank": 4508
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.03670310974121094,
+              "rank": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "text": "  ",
+      "phenotype": "other_failure",
+      "seed_similarity": -0.2538421154022217,
+      "steps": [
+        {
+          "prefix_ids": [],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 6.836332321166992
+            },
+            {
+              "id": 138,
+              "text": "  ",
+              "logit": 6.811104774475098
+            },
+            {
+              "id": 623,
+              "text": " \"",
+              "logit": 3.3394927978515625
+            },
+            {
+              "id": 818,
+              "text": "The",
+              "logit": 2.6047592163085938
+            },
+            {
+              "id": 9366,
+              "text": "Please",
+              "logit": 2.3929080963134766
+            },
+            {
+              "id": 21067,
+              "text": "\u0434\u0435\u043b\u0438",
+              "logit": 2.196880340576172
+            },
+            {
+              "id": 139,
+              "text": "   ",
+              "logit": 2.0483205318450928
+            },
+            {
+              "id": 236913,
+              "text": "\u201c",
+              "logit": 1.4249305725097656
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -16.922956466674805,
+              "rank": 3864
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -14.01762580871582,
+              "rank": 725
+            },
+            {
+              "id": 138,
+              "text": "  ",
+              "logprob": -0.761152982711792,
+              "rank": 2
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -25.915931701660156,
+              "rank": 125753
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.7359254360198975,
+              "rank": 1
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775
+          ],
+          "top": [
+            {
+              "id": 138,
+              "text": "  ",
+              "logit": 11.790874481201172
+            },
+            {
+              "id": 236743,
+              "text": " ",
+              "logit": 4.704029083251953
+            },
+            {
+              "id": 139,
+              "text": "   ",
+              "logit": 3.5459489822387695
+            },
+            {
+              "id": 669,
+              "text": " The",
+              "logit": 3.1417288780212402
+            },
+            {
+              "id": 5213,
+              "text": " **",
+              "logit": 2.148311138153076
+            },
+            {
+              "id": 107,
+              "text": "\n",
+              "logit": 1.864616870880127
+            },
+            {
+              "id": 35028,
+              "text": " Seven",
+              "logit": 0.5690135955810547
+            },
+            {
+              "id": 7323,
+              "text": " Please",
+              "logit": 0.480393648147583
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -19.491960525512695,
+              "rank": 1949
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -11.482315063476562,
+              "rank": 10
+            },
+            {
+              "id": 138,
+              "text": "  ",
+              "logprob": -0.001642665360122919,
+              "rank": 1
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -26.01555061340332,
+              "rank": 58727
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -23.0723819732666,
+              "rank": 16677
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775,
+            152786
+          ],
+          "top": [
+            {
+              "id": 83149,
+              "text": " lupa",
+              "logit": 12.924440383911133
+            },
+            {
+              "id": 1390,
+              "text": "...",
+              "logit": 12.515313148498535
+            },
+            {
+              "id": 36483,
+              "text": " makan",
+              "logit": 12.493806838989258
+            },
+            {
+              "id": 24002,
+              "text": "...\"",
+              "logit": 12.345832824707031
+            },
+            {
+              "id": 108844,
+              "text": " tidur",
+              "logit": 12.310214042663574
+            },
+            {
+              "id": 11305,
+              "text": " saya",
+              "logit": 12.178732872009277
+            },
+            {
+              "id": 1001,
+              "text": " di",
+              "logit": 11.903599739074707
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 11.632251739501953
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -11.830670356750488,
+              "rank": 658
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -15.75158405303955,
+              "rank": 2900
+            },
+            {
+              "id": 138,
+              "text": "  ",
+              "logprob": -7.270344257354736,
+              "rank": 70
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -20.940818786621094,
+              "rank": 16402
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -3.2213969230651855,
+              "rank": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 229004,
+      "text": "}+...+\\",
+      "phenotype": "other_failure",
+      "seed_similarity": 0.2691188454627991,
+      "steps": [
+        {
+          "prefix_ids": [],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 13.089123725891113
+            },
+            {
+              "id": 46238,
+              "text": "...\")",
+              "logit": 11.279253959655762
+            },
+            {
+              "id": 1390,
+              "text": "...",
+              "logit": 10.8905668258667
+            },
+            {
+              "id": 11856,
+              "text": "\u062a\u0645",
+              "logit": 10.436731338500977
+            },
+            {
+              "id": 72740,
+              "text": "\"...",
+              "logit": 9.828907012939453
+            },
+            {
+              "id": 24002,
+              "text": "...\"",
+              "logit": 9.184678077697754
+            },
+            {
+              "id": 818,
+              "text": "The",
+              "logit": 8.984546661376953
+            },
+            {
+              "id": 18803,
+              "text": "shall",
+              "logit": 8.916180610656738
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -21.415388107299805,
+              "rank": 13486
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -15.187872886657715,
+              "rank": 923
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -30.189973831176758,
+              "rank": 121468
+            },
+            {
+              "id": 229004,
+              "text": "}+...+\\",
+              "logprob": -5.936741828918457,
+              "rank": 11
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.3835514783859253,
+              "rank": 1
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775
+          ],
+          "top": [
+            {
+              "id": 229004,
+              "text": "}+...+\\",
+              "logit": 21.173372268676758
+            },
+            {
+              "id": 92660,
+              "text": "...')",
+              "logit": 19.723180770874023
+            },
+            {
+              "id": 46238,
+              "text": "...\")",
+              "logit": 18.50682830810547
+            },
+            {
+              "id": 1390,
+              "text": "...",
+              "logit": 18.37766456604004
+            },
+            {
+              "id": 11856,
+              "text": "\u062a\u0645",
+              "logit": 18.24226188659668
+            },
+            {
+              "id": 228742,
+              "text": "...',",
+              "logit": 17.928176879882812
+            },
+            {
+              "id": 40914,
+              "text": "..\\",
+              "logit": 17.52423095703125
+            },
+            {
+              "id": 53190,
+              "text": ")...",
+              "logit": 17.352445602416992
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -18.88823127746582,
+              "rank": 6371
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -12.507001876831055,
+              "rank": 254
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -25.46652603149414,
+              "rank": 60971
+            },
+            {
+              "id": 229004,
+              "text": "}+...+\\",
+              "logprob": -0.4680293798446655,
+              "rank": 1
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -22.827260971069336,
+              "rank": 29036
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775,
+            152786
+          ],
+          "top": [
+            {
+              "id": 1390,
+              "text": "...",
+              "logit": 19.377334594726562
+            },
+            {
+              "id": 24002,
+              "text": "...\"",
+              "logit": 18.852903366088867
+            },
+            {
+              "id": 36483,
+              "text": " makan",
+              "logit": 17.535785675048828
+            },
+            {
+              "id": 29848,
+              "text": " saja",
+              "logit": 17.053861618041992
+            },
+            {
+              "id": 49256,
+              "text": "...\",",
+              "logit": 16.811281204223633
+            },
+            {
+              "id": 1001,
+              "text": " di",
+              "logit": 16.506147384643555
+            },
+            {
+              "id": 236764,
+              "text": ",",
+              "logit": 16.139846801757812
+            },
+            {
+              "id": 2098,
+              "text": ",\"",
+              "logit": 15.803738594055176
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -15.182188987731934,
+              "rank": 2043
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -19.939964294433594,
+              "rank": 9929
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -20.281896591186523,
+              "rank": 11056
+            },
+            {
+              "id": 229004,
+              "text": "}+...+\\",
+              "logprob": -19.00031089782715,
+              "rank": 7348
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -5.34647798538208,
+              "rank": 17
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 170696,
+      "text": "},\"",
+      "phenotype": "other_failure",
+      "seed_similarity": 0.32446637749671936,
+      "steps": [
+        {
+          "prefix_ids": [],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": -2.1035423278808594
+            },
+            {
+              "id": 25938,
+              "text": "\"}",
+              "logit": -5.2327985763549805
+            },
+            {
+              "id": 170696,
+              "text": "},\"",
+              "logit": -5.919408798217773
+            },
+            {
+              "id": 1935,
+              "text": "\"]",
+              "logit": -7.3680315017700195
+            },
+            {
+              "id": 3048,
+              "text": "You",
+              "logit": -7.563789367675781
+            },
+            {
+              "id": 1373,
+              "text": "\")",
+              "logit": -8.03736400604248
+            },
+            {
+              "id": 4119,
+              "text": "[\"",
+              "logit": -8.110769271850586
+            },
+            {
+              "id": 236783,
+              "text": "}",
+              "logit": -8.558975219726562
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -15.372281074523926,
+              "rank": 475
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -10.352263450622559,
+              "rank": 52
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -29.302139282226562,
+              "rank": 101509
+            },
+            {
+              "id": 170696,
+              "text": "},\"",
+              "logprob": -3.904210329055786,
+              "rank": 3
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.0883437842130661,
+              "rank": 1
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775
+          ],
+          "top": [
+            {
+              "id": 170696,
+              "text": "},\"",
+              "logit": -0.8191342353820801
+            },
+            {
+              "id": 10623,
+              "text": "}\"",
+              "logit": -1.0260069370269775
+            },
+            {
+              "id": 25938,
+              "text": "\"}",
+              "logit": -2.4138684272766113
+            },
+            {
+              "id": 1935,
+              "text": "\"]",
+              "logit": -2.5090219974517822
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logit": -3.6049628257751465
+            },
+            {
+              "id": 99471,
+              "text": "\"]}",
+              "logit": -4.446459770202637
+            },
+            {
+              "id": 50190,
+              "text": "]\"",
+              "logit": -4.595382213592529
+            },
+            {
+              "id": 18992,
+              "text": "\"])",
+              "logit": -4.725164413452148
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -13.904196739196777,
+              "rank": 781
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -3.7046947479248047,
+              "rank": 5
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -20.672687530517578,
+              "rank": 18758
+            },
+            {
+              "id": 170696,
+              "text": "},\"",
+              "logprob": -0.9188660383224487,
+              "rank": 1
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -7.35203218460083,
+              "rank": 35
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775,
+            152786
+          ],
+          "top": [
+            {
+              "id": 1390,
+              "text": "...",
+              "logit": 12.596882820129395
+            },
+            {
+              "id": 24002,
+              "text": "...\"",
+              "logit": 11.435809135437012
+            },
+            {
+              "id": 29848,
+              "text": " saja",
+              "logit": 11.135985374450684
+            },
+            {
+              "id": 2098,
+              "text": ",\"",
+              "logit": 11.003911972045898
+            },
+            {
+              "id": 236764,
+              "text": ",",
+              "logit": 10.827838897705078
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 10.629284858703613
+            },
+            {
+              "id": 83149,
+              "text": " lupa",
+              "logit": 10.137568473815918
+            },
+            {
+              "id": 36483,
+              "text": " makan",
+              "logit": 10.03868579864502
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -10.739062309265137,
+              "rank": 446
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -14.214076042175293,
+              "rank": 1988
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -19.18242073059082,
+              "rank": 12844
+            },
+            {
+              "id": 170696,
+              "text": "},\"",
+              "logprob": -13.61562728881836,
+              "rank": 1550
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -3.1297428607940674,
+              "rank": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 229297,
+      "text": " \u092c\u091a\u093e\u092f\u093e",
+      "phenotype": "other_failure",
+      "seed_similarity": 0.4409162998199463,
+      "steps": [
+        {
+          "prefix_ids": [],
+          "top": [
+            {
+              "id": 21452,
+              "text": "saved",
+              "logit": -22.580366134643555
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": -22.804624557495117
+            },
+            {
+              "id": 229297,
+              "text": " \u092c\u091a\u093e\u092f\u093e",
+              "logit": -22.899803161621094
+            },
+            {
+              "id": 236763,
+              "text": "b",
+              "logit": -23.50888442993164
+            },
+            {
+              "id": 46970,
+              "text": "wis",
+              "logit": -23.703449249267578
+            },
+            {
+              "id": 72294,
+              "text": "Saved",
+              "logit": -23.80545425415039
+            },
+            {
+              "id": 9849,
+              "text": "was",
+              "logit": -24.239978790283203
+            },
+            {
+              "id": 236885,
+              "text": "\u092c",
+              "logit": -24.275501251220703
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -21.095457077026367,
+              "rank": 15445
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -15.947325706481934,
+              "rank": 2270
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -19.86890983581543,
+              "rank": 10170
+            },
+            {
+              "id": 229297,
+              "text": " \u092c\u091a\u093e\u092f\u093e",
+              "logprob": -1.7898393869400024,
+              "rank": 3
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -1.6946607828140259,
+              "rank": 2
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775
+          ],
+          "top": [
+            {
+              "id": 229297,
+              "text": " \u092c\u091a\u093e\u092f\u093e",
+              "logit": -59.12303924560547
+            },
+            {
+              "id": 236885,
+              "text": "\u092c",
+              "logit": -60.4111328125
+            },
+            {
+              "id": 4505,
+              "text": "\u092d\u093e",
+              "logit": -60.48011016845703
+            },
+            {
+              "id": 5202,
+              "text": "\u092a\u093e",
+              "logit": -61.29869842529297
+            },
+            {
+              "id": 20983,
+              "text": "\u092c\u0947",
+              "logit": -62.54109191894531
+            },
+            {
+              "id": 236867,
+              "text": "\u09ac",
+              "logit": -62.61687088012695
+            },
+            {
+              "id": 22928,
+              "text": "\u0baa\u0bbe",
+              "logit": -63.18653106689453
+            },
+            {
+              "id": 113660,
+              "text": "\u0935\u093e\u092f\u093e",
+              "logit": -63.21389389038086
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -18.611330032348633,
+              "rank": 6111
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -13.754671096801758,
+              "rank": 742
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -16.28074836730957,
+              "rank": 2393
+            },
+            {
+              "id": 229297,
+              "text": " \u092c\u091a\u093e\u092f\u093e",
+              "logprob": -0.6282443404197693,
+              "rank": 1
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -15.924539566040039,
+              "rank": 2054
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775,
+            152786
+          ],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 7.585478782653809
+            },
+            {
+              "id": 24002,
+              "text": "...\"",
+              "logit": 0.7885055541992188
+            },
+            {
+              "id": 72740,
+              "text": "\"...",
+              "logit": -0.8592033386230469
+            },
+            {
+              "id": 1764,
+              "text": " aw",
+              "logit": -1.0306062698364258
+            },
+            {
+              "id": 1781,
+              "text": ".\"",
+              "logit": -1.0957326889038086
+            },
+            {
+              "id": 2098,
+              "text": ",\"",
+              "logit": -2.238668441772461
+            },
+            {
+              "id": 3056,
+              "text": "\".",
+              "logit": -2.3227109909057617
+            },
+            {
+              "id": 63768,
+              "text": " terl",
+              "logit": -2.6267309188842773
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -19.57746124267578,
+              "rank": 5945
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -17.021345138549805,
+              "rank": 1225
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -20.19058609008789,
+              "rank": 8313
+            },
+            {
+              "id": 229297,
+              "text": " \u092c\u091a\u093e\u092f\u093e",
+              "logprob": -18.302099227905273,
+              "rank": 2836
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.0024946779012680054,
+              "rank": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 174149,
+      "text": " \u0b9c\u0bc0\u0baf\u0bb8\u0bbf\u0ba9\u0bcd",
+      "phenotype": "other_failure",
+      "seed_similarity": 0.9986953735351562,
+      "steps": [
+        {
+          "prefix_ids": [],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 4.551174163818359
+            },
+            {
+              "id": 241558,
+              "text": "\uc8c4",
+              "logit": 2.9644718170166016
+            },
+            {
+              "id": 38439,
+              "text": "\u0440\u0430\u0437\u0443",
+              "logit": 1.8453874588012695
+            },
+            {
+              "id": 228547,
+              "text": "\u3054\u7406\u89e3",
+              "logit": 1.5909614562988281
+            },
+            {
+              "id": 199772,
+              "text": " odpov\u011b",
+              "logit": 1.3069753646850586
+            },
+            {
+              "id": 885,
+              "text": "(\"",
+              "logit": 0.3228902816772461
+            },
+            {
+              "id": 67955,
+              "text": "d\u011b",
+              "logit": -0.4922046661376953
+            },
+            {
+              "id": 35846,
+              "text": "\u0441\u043a\u0443\u044e",
+              "logit": -0.9696273803710938
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -17.060266494750977,
+              "rank": 6845
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -11.979998588562012,
+              "rank": 631
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -15.192785263061523,
+              "rank": 3067
+            },
+            {
+              "id": 174149,
+              "text": " \u0b9c\u0bc0\u0baf\u0bb8\u0bbf\u0ba9\u0bcd",
+              "logprob": -24.53201675415039,
+              "rank": 65828
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.39133498072624207,
+              "rank": 1
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775
+          ],
+          "top": [
+            {
+              "id": 203472,
+              "text": " consideraci\u00f3n",
+              "logit": 4.973507404327393
+            },
+            {
+              "id": 226075,
+              "text": " rehabilitaci\u00f3n",
+              "logit": 4.589824676513672
+            },
+            {
+              "id": 99471,
+              "text": "\"]}",
+              "logit": 4.231805801391602
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logit": 3.550220251083374
+            },
+            {
+              "id": 165566,
+              "text": "\u0e14\u0e39\u0e41\u0e25",
+              "logit": 2.899808883666992
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logit": 2.809634208679199
+            },
+            {
+              "id": 185508,
+              "text": " decena",
+              "logit": 2.789367198944092
+            },
+            {
+              "id": 234167,
+              "text": " preocupaciones",
+              "logit": 2.7489843368530273
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -15.551207542419434,
+              "rank": 5225
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -3.551132917404175,
+              "rank": 6
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -2.810546875,
+              "rank": 4
+            },
+            {
+              "id": 174149,
+              "text": " \u0b9c\u0bc0\u0baf\u0bb8\u0bbf\u0ba9\u0bcd",
+              "logprob": -22.28054428100586,
+              "rank": 39576
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -14.71749210357666,
+              "rank": 3785
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775,
+            152786
+          ],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 18.898529052734375
+            },
+            {
+              "id": 24002,
+              "text": "...\"",
+              "logit": 14.39909553527832
+            },
+            {
+              "id": 2098,
+              "text": ",\"",
+              "logit": 11.520927429199219
+            },
+            {
+              "id": 72740,
+              "text": "\"...",
+              "logit": 11.236223220825195
+            },
+            {
+              "id": 1390,
+              "text": "...",
+              "logit": 11.234335899353027
+            },
+            {
+              "id": 1764,
+              "text": " aw",
+              "logit": 10.007913589477539
+            },
+            {
+              "id": 48918,
+              "text": " malam",
+              "logit": 9.714016914367676
+            },
+            {
+              "id": 1781,
+              "text": ".\"",
+              "logit": 9.699197769165039
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -20.38617706298828,
+              "rank": 2686
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -22.266931533813477,
+              "rank": 5458
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -21.69650650024414,
+              "rank": 4463
+            },
+            {
+              "id": 174149,
+              "text": " \u0b9c\u0bc0\u0baf\u0bb8\u0bbf\u0ba9\u0bcd",
+              "logprob": -35.7025032043457,
+              "rank": 178586
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.014188835397362709,
+              "rank": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 213759,
+      "text": "dfsonic",
+      "phenotype": "quedado",
+      "seed_similarity": 1.0,
+      "steps": [
+        {
+          "prefix_ids": [],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 7.074565887451172
+            },
+            {
+              "id": 241558,
+              "text": "\uc8c4",
+              "logit": 1.7846565246582031
+            },
+            {
+              "id": 885,
+              "text": "(\"",
+              "logit": 0.7568836212158203
+            },
+            {
+              "id": 38439,
+              "text": "\u0440\u0430\u0437\u0443",
+              "logit": 0.1553974151611328
+            },
+            {
+              "id": 228547,
+              "text": "\u3054\u7406\u89e3",
+              "logit": -0.29792749881744385
+            },
+            {
+              "id": 199772,
+              "text": " odpov\u011b",
+              "logit": -0.9587717056274414
+            },
+            {
+              "id": 8612,
+              "text": "\"\"",
+              "logit": -1.0919835567474365
+            },
+            {
+              "id": 13813,
+              "text": "\u0441\u0456",
+              "logit": -1.3167800903320312
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -20.324739456176758,
+              "rank": 6984
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -14.905082702636719,
+              "rank": 475
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -20.300371170043945,
+              "rank": 6889
+            },
+            {
+              "id": 213759,
+              "text": "dfsonic",
+              "logprob": -28.557296752929688,
+              "rank": 84716
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.01199932862073183,
+              "rank": 1
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775
+          ],
+          "top": [
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logit": 4.6769514083862305
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logit": 4.2877888679504395
+            },
+            {
+              "id": 226075,
+              "text": " rehabilitaci\u00f3n",
+              "logit": 3.273984432220459
+            },
+            {
+              "id": 234167,
+              "text": " preocupaciones",
+              "logit": 3.223367214202881
+            },
+            {
+              "id": 99471,
+              "text": "\"]}",
+              "logit": 3.191511869430542
+            },
+            {
+              "id": 165566,
+              "text": "\u0e14\u0e39\u0e41\u0e25",
+              "logit": 3.0164661407470703
+            },
+            {
+              "id": 203472,
+              "text": " consideraci\u00f3n",
+              "logit": 3.01138973236084
+            },
+            {
+              "id": 230355,
+              "text": " pol\u00e9mica",
+              "logit": 2.100304365158081
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -16.70876693725586,
+              "rank": 6246
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -1.5865015983581543,
+              "rank": 2
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -1.1973390579223633,
+              "rank": 1
+            },
+            {
+              "id": 213759,
+              "text": "dfsonic",
+              "logprob": -22.355403900146484,
+              "rank": 35297
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -14.075289726257324,
+              "rank": 2160
+            }
+          ]
+        },
+        {
+          "prefix_ids": [
+            236775,
+            152786
+          ],
+          "top": [
+            {
+              "id": 236775,
+              "text": "\"",
+              "logit": 18.52890968322754
+            },
+            {
+              "id": 24002,
+              "text": "...\"",
+              "logit": 14.502809524536133
+            },
+            {
+              "id": 1390,
+              "text": "...",
+              "logit": 11.761319160461426
+            },
+            {
+              "id": 2098,
+              "text": ",\"",
+              "logit": 11.576921463012695
+            },
+            {
+              "id": 72740,
+              "text": "\"...",
+              "logit": 11.205962181091309
+            },
+            {
+              "id": 1764,
+              "text": " aw",
+              "logit": 10.20804214477539
+            },
+            {
+              "id": 48918,
+              "text": " malam",
+              "logit": 10.040285110473633
+            },
+            {
+              "id": 1781,
+              "text": ".\"",
+              "logit": 9.94334602355957
+            }
+          ],
+          "tracked": [
+            {
+              "id": 1,
+              "text": "<eos>",
+              "logprob": -19.537614822387695,
+              "rank": 2562
+            },
+            {
+              "id": 106,
+              "text": "<end_of_turn>",
+              "logprob": -21.37544059753418,
+              "rank": 5180
+            },
+            {
+              "id": 152786,
+              "text": " quedado",
+              "logprob": -21.239591598510742,
+              "rank": 4951
+            },
+            {
+              "id": 213759,
+              "text": "dfsonic",
+              "logprob": -34.872554779052734,
+              "rank": 181725
+            },
+            {
+              "id": 236775,
+              "text": "\"",
+              "logprob": -0.023594912141561508,
+              "rank": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Token frequency counts include punctuation and newline but exclude special IDs and EOS.",
+    "Cosine is similarity, not causal proof.",
+    "Teacher-forced prefixes are interventions, not necessarily naturally generated."
+  ]
+}
