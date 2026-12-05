@@ -69,7 +69,12 @@ def main():
     w = model.get_input_embeddings().weight.detach()
     n,d = w.shape
     special = set(tok.all_special_ids)
-    valid = np.array([i < len(tok) and i not in special for i in range(n)])
+    vocab_size = len(tok)
+    valid = np.arange(n) < vocab_size
+    for i in special:
+        if 0 <= i < n:
+            valid[i] = False
+    stage("vocabulary_mask_ready",vocab_size=vocab_size,eligible=int(valid.sum()))
     stage("embedding_norms",shape=[n,d])
     norms = torch.linalg.vector_norm(w, dim=1).numpy()
     if not np.isfinite(norms).all():
@@ -140,7 +145,7 @@ def main():
         "threshold":0.999,"clusters":cluster_rows})
     write_json("candidates.json",[row(i) for i in candidate_ids])
     summary = {"model":MODEL,"revision":revision,"torch":torch.__version__,"transformers":transformers.__version__,
-        "python":platform.python_version(),"embedding_shape":[n,d],"vocabulary_size":len(tok),
+        "python":platform.python_version(),"embedding_shape":[n,d],"vocabulary_size":vocab_size,
         "eligible_non_special":len(eligible),"zero_norm_rows":int((norms==0).sum()),
         "norm_quantiles":{str(q):float(np.quantile(norms[eligible],q)) for q in [0,.001,.01,.05,.25,.5,.75,.95,.99,.999,1]},
         "anchor_threshold_counts":{str(t):int((best[eligible]>=t).sum()) for t in [.9,.95,.98,.99,.995,.999,.9999,.99999]},
