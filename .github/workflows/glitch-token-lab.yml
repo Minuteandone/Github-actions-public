@@ -1,0 +1,61 @@
+name: Glitch Token Lab
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/glitch-token-lab.yml'
+      - 'glitch-token-lab/probe.py'
+permissions:
+  contents: write
+concurrency:
+  group: glitch-token-lab
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      MODEL_REVISION: ac82b4e820549b854eebf28ce6dedaf9fdfa17b3
+      OUTPUT_DIR: glitch-token-lab/results/${{ github.run_id }}-${{ github.run_attempt }}
+    steps:
+      - name: Check model access credential
+        id: auth
+        shell: bash
+        run: |
+          if [ -z "$HF_TOKEN" ]; then
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::HF_TOKEN is missing. Accept the official Gemma terms and add an authorized read token to run this experiment."
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.auth.outputs.ready == 'true'
+      - uses: actions/setup-python@v5
+        if: steps.auth.outputs.ready == 'true'
+        with:
+          python-version: '3.11'
+      - name: Verify official model access
+        if: steps.auth.outputs.ready == 'true'
+        run: |
+          python -m pip install 'huggingface_hub>=0.34,<1'
+          python -c 'from huggingface_hub import hf_hub_download; import os; hf_hub_download("google/gemma-3-270m-it","config.json",revision=os.environ["MODEL_REVISION"])'
+      - name: Install CPU dependencies
+        if: steps.auth.outputs.ready == 'true'
+        run: |
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install 'transformers>=4.56,<5' 'numpy<3' 'huggingface_hub<1' sentencepiece
+      - name: Run experiment
+        if: steps.auth.outputs.ready == 'true'
+        run: python glitch-token-lab/probe.py
+      - name: Save results in Git
+        if: steps.auth.outputs.ready == 'true'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- "$OUTPUT_DIR"
+          git commit -m "Save glitch token experiment $GITHUB_RUN_ID/$GITHUB_RUN_ATTEMPT"
+          git pull --rebase origin main
+          git push origin HEAD:main
