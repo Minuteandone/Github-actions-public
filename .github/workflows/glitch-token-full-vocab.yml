@@ -1,0 +1,93 @@
+name: Full Vocabulary Glitch Screen
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/glitch-token-full-vocab.yml'
+permissions:
+  contents: write
+concurrency:
+  group: glitch-token-full-vocab
+  cancel-in-progress: false
+env:
+  OUTPUT_DIR: glitch-token-lab/full-vocab/${{ github.run_id }}
+  SHARDS: '64'
+  BATCH_SIZE: '32'
+  HF_HUB_DISABLE_TELEMETRY: '1'
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63]
+    env:
+      SHARD: ${{ matrix.shard }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate source and install dependencies
+        run: |
+          python -m py_compile glitch-token-lab/full_vocab.py glitch-token-lab/aggregate_full_vocab.py
+          python -m pip install 'torch==2.15.0' --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install 'transformers==4.57.6' 'numpy<3' 'huggingface_hub>=0.34,<1' sentencepiece
+      - name: Screen vocabulary shard
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          test -n "$HF_TOKEN" || exit 1
+          python -u glitch-token-lab/full_vocab.py
+      - name: Save resumable shard
+        if: always()
+        shell: bash
+        run: |
+          printf -v shard '%02d' "$SHARD"
+          f="$OUTPUT_DIR/screen-$shard.jsonl"
+          if [ ! -f "$f" ]; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$f"
+          if [ -f "$OUTPUT_DIR/screen-$shard-summary.json" ]; then
+            git add "$OUTPUT_DIR/screen-$shard-summary.json"
+          fi
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Save full vocabulary screen $SHARD run $GITHUB_RUN_ID"
+          for attempt in $(seq 1 20); do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((2 + SHARD % 11 + attempt))
+          done
+          exit 1
+  aggregate:
+    needs: screen
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Aggregate vocabulary results
+        run: python glitch-token-lab/aggregate_full_vocab.py
+      - name: Save aggregate
+        if: always()
+        run: |
+          if [ ! -f "$OUTPUT_DIR/summary.json" ]; then exit 1; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$OUTPUT_DIR/summary.json" "$OUTPUT_DIR/new_copy_failures.jsonl"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Aggregate full vocabulary screen $GITHUB_RUN_ID"
+          git pull --rebase origin main
+          git push origin HEAD:main
