@@ -89,4 +89,5 @@ jobs:
           git pull --rebase origin main
           git push origin HEAD:main
       - name: Enforce completeness
-        run: python -c 'import json,os; from pathlib import Path; s=json.loads((Path(os.environ["OUTPUT_DIR"])/"summary.json").read_text()); assert s["complete"], f"Incomplete coverage: {s}"'
+        run: |
+          python -c 'import json,os; from pathlib import Path; s=json.loads((Path(os.environ["OUTPUT_DIR"])/"summary.json").read_text()); assert s["complete"], f"Incomplete coverage: {s}"'
