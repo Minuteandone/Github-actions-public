@@ -1,0 +1,92 @@
+name: Exhaustive Glitch Candidate Screening
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/glitch-token-exhaustive.yml'
+permissions:
+  contents: write
+concurrency:
+  group: glitch-token-exhaustive
+  cancel-in-progress: false
+env:
+  OUTPUT_DIR: glitch-token-lab/exhaustive/${{ github.run_id }}
+  SHARDS: '16'
+  BATCH_SIZE: '12'
+  HF_HUB_DISABLE_TELEMETRY: '1'
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    env:
+      SHARD: ${{ matrix.shard }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate source and install dependencies
+        run: |
+          python -m py_compile glitch-token-lab/exhaustive.py
+          python -m pip install 'torch==2.15.0' --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install 'transformers==4.57.6' 'numpy<3' 'huggingface_hub>=0.34,<1' sentencepiece
+      - name: Test candidate shard
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          test -n "$HF_TOKEN" || { echo "::error::Missing HF_TOKEN"; exit 1; }
+          python -u glitch-token-lab/exhaustive.py
+      - name: Persist shard results
+        if: always()
+        shell: bash
+        run: |
+          printf -v shard '%02d' "$SHARD"
+          if [ ! -f "$OUTPUT_DIR/shard-$shard.jsonl" ]; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$OUTPUT_DIR/shard-$shard.jsonl"
+          if [ -f "$OUTPUT_DIR/shard-$shard-summary.json" ]; then
+            git add "$OUTPUT_DIR/shard-$shard-summary.json"
+          fi
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Save exhaustive glitch screening shard $SHARD (run $GITHUB_RUN_ID)"
+          for attempt in $(seq 1 12); do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((2 + SHARD % 7 + attempt))
+          done
+          exit 1
+  aggregate:
+    needs: screen
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Aggregate and verify exact candidate coverage
+        run: python glitch-token-lab/aggregate_exhaustive.py
+      - name: Save aggregate
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$OUTPUT_DIR/summary.json"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Aggregate exhaustive glitch candidate results $GITHUB_RUN_ID"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Enforce completeness
+        run: python -c 'import json,os; from pathlib import Path; s=json.loads((Path(os.environ["OUTPUT_DIR"])/"summary.json").read_text()); assert s["complete"], f"Incomplete coverage: {s}"'
