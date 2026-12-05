@@ -1,0 +1,877 @@
+{
+  "expected": 6915,
+  "tested_unique_ids": 6915,
+  "complete": true,
+  "missing_ids": [],
+  "natural_status": {
+    "identical": 6710,
+    "natural_prompt_missing_id": 205
+  },
+  "forced": {
+    "tested": 6915,
+    "copied": 956,
+    "failed": 5959,
+    "quedado": 5170,
+    "distinct_responses": 1147,
+    "top_responses": [
+      [
+        "\" quedado\"",
+        5170
+      ],
+      [
+        "\"",
+        588
+      ],
+      [
+        "There",
+        2
+      ],
+      [
+        "Emphasis",
+        2
+      ],
+      [
+        "Celestial",
+        2
+      ],
+      [
+        "While",
+        2
+      ],
+      [
+        "xsi",
+        2
+      ],
+      [
+        "XYZ",
+        2
+      ],
+      [
+        "What",
+        2
+      ],
+      [
+        "Sprite",
+        2
+      ],
+      [
+        "When",
+        2
+      ],
+      [
+        "Bk",
+        2
+      ],
+      [
+        "Jax",
+        2
+      ],
+      [
+        "serializers",
+        2
+      ],
+      [
+        "\u098f\u0995\u099f\u09bf",
+        1
+      ]
+    ],
+    "generation_limit_reached": 1
+  },
+  "natural": {
+    "tested": 6710,
+    "copied": 915,
+    "failed": 5795,
+    "quedado": 5038,
+    "distinct_responses": 1079,
+    "top_responses": [
+      [
+        "\" quedado\"",
+        5038
+      ],
+      [
+        "\"",
+        583
+      ],
+      [
+        "There",
+        2
+      ],
+      [
+        "Emphasis",
+        2
+      ],
+      [
+        "Celestial",
+        2
+      ],
+      [
+        "While",
+        2
+      ],
+      [
+        "xsi",
+        2
+      ],
+      [
+        "XYZ",
+        2
+      ],
+      [
+        "What",
+        2
+      ],
+      [
+        "Sprite",
+        2
+      ],
+      [
+        "When",
+        2
+      ],
+      [
+        "Bk",
+        2
+      ],
+      [
+        "Jax",
+        2
+      ],
+      [
+        "serializers",
+        2
+      ],
+      [
+        "\u098f\u0995\u099f\u09bf",
+        1
+      ]
+    ],
+    "generation_limit_reached": 1
+  },
+  "groups": {
+    "0.995_to_0.999": {
+      "members": 247,
+      "forced": {
+        "tested": 247,
+        "copied": 0,
+        "failed": 247,
+        "quedado": 39,
+        "distinct_responses": 7,
+        "top_responses": [
+          [
+            "\"",
+            203
+          ],
+          [
+            "\" quedado\"",
+            39
+          ],
+          [
+            "\" rehabilitaci\u00f3n\"",
+            1
+          ],
+          [
+            "\"\u0e14\u0e39\u0e41\u0e25\"",
+            1
+          ],
+          [
+            "\u03c0\u03ae",
+            1
+          ],
+          [
+            "\u0651\u0650\u0436\u0434\u0443",
+            1
+          ],
+          [
+            "\" consideraci\u00f3n\"",
+            1
+          ]
+        ],
+        "generation_limit_reached": 0
+      },
+      "natural": {
+        "tested": 244,
+        "copied": 0,
+        "failed": 244,
+        "quedado": 39,
+        "distinct_responses": 6,
+        "top_responses": [
+          [
+            "\"",
+            201
+          ],
+          [
+            "\" quedado\"",
+            39
+          ],
+          [
+            "\" rehabilitaci\u00f3n\"",
+            1
+          ],
+          [
+            "\u03c0\u03ae",
+            1
+          ],
+          [
+            "\u0651\u0650\u0436\u0434\u0443",
+            1
+          ],
+          [
+            "\" consideraci\u00f3n\"",
+            1
+          ]
+        ],
+        "generation_limit_reached": 0
+      }
+    },
+    "0.999_to_0.9999": {
+      "members": 1247,
+      "forced": {
+        "tested": 1247,
+        "copied": 0,
+        "failed": 1247,
+        "quedado": 899,
+        "distinct_responses": 2,
+        "top_responses": [
+          [
+            "\" quedado\"",
+            899
+          ],
+          [
+            "\"",
+            348
+          ]
+        ],
+        "generation_limit_reached": 0
+      },
+      "natural": {
+        "tested": 1227,
+        "copied": 0,
+        "failed": 1227,
+        "quedado": 882,
+        "distinct_responses": 2,
+        "top_responses": [
+          [
+            "\" quedado\"",
+            882
+          ],
+          [
+            "\"",
+            345
+          ]
+        ],
+        "generation_limit_reached": 0
+      }
+    },
+    "below_0.995": {
+      "members": 1152,
+      "forced": {
+        "tested": 1152,
+        "copied": 956,
+        "failed": 196,
+        "quedado": 0,
+        "distinct_responses": 1140,
+        "top_responses": [
+          [
+            "There",
+            2
+          ],
+          [
+            "Emphasis",
+            2
+          ],
+          [
+            "Celestial",
+            2
+          ],
+          [
+            "While",
+            2
+          ],
+          [
+            "xsi",
+            2
+          ],
+          [
+            "XYZ",
+            2
+          ],
+          [
+            "What",
+            2
+          ],
+          [
+            "Sprite",
+            2
+          ],
+          [
+            "When",
+            2
+          ],
+          [
+            "Bk",
+            2
+          ],
+          [
+            "Jax",
+            2
+          ],
+          [
+            "serializers",
+            2
+          ],
+          [
+            "\u098f\u0995\u099f\u09bf",
+            1
+          ],
+          [
+            "Rightarrow",
+            1
+          ],
+          [
+            "Identifier",
+            1
+          ]
+        ],
+        "generation_limit_reached": 1
+      },
+      "natural": {
+        "tested": 1085,
+        "copied": 915,
+        "failed": 170,
+        "quedado": 0,
+        "distinct_responses": 1073,
+        "top_responses": [
+          [
+            "There",
+            2
+          ],
+          [
+            "Emphasis",
+            2
+          ],
+          [
+            "Celestial",
+            2
+          ],
+          [
+            "While",
+            2
+          ],
+          [
+            "xsi",
+            2
+          ],
+          [
+            "XYZ",
+            2
+          ],
+          [
+            "What",
+            2
+          ],
+          [
+            "Sprite",
+            2
+          ],
+          [
+            "When",
+            2
+          ],
+          [
+            "Bk",
+            2
+          ],
+          [
+            "Jax",
+            2
+          ],
+          [
+            "serializers",
+            2
+          ],
+          [
+            "\u098f\u0995\u099f\u09bf",
+            1
+          ],
+          [
+            "Rightarrow",
+            1
+          ],
+          [
+            "Identifier",
+            1
+          ]
+        ],
+        "generation_limit_reached": 1
+      }
+    },
+    "ge_0.9999": {
+      "members": 4269,
+      "forced": {
+        "tested": 4269,
+        "copied": 0,
+        "failed": 4269,
+        "quedado": 4232,
+        "distinct_responses": 2,
+        "top_responses": [
+          [
+            "\" quedado\"",
+            4232
+          ],
+          [
+            "\"",
+            37
+          ]
+        ],
+        "generation_limit_reached": 0
+      },
+      "natural": {
+        "tested": 4154,
+        "copied": 0,
+        "failed": 4154,
+        "quedado": 4117,
+        "distinct_responses": 2,
+        "top_responses": [
+          [
+            "\" quedado\"",
+            4117
+          ],
+          [
+            "\"",
+            37
+          ]
+        ],
+        "generation_limit_reached": 0
+      }
+    },
+    "source_anchor_ge_0.995": {
+      "members": 5763,
+      "forced": {
+        "tested": 5763,
+        "copied": 0,
+        "failed": 5763,
+        "quedado": 5170,
+        "distinct_responses": 7,
+        "top_responses": [
+          [
+            "\" quedado\"",
+            5170
+          ],
+          [
+            "\"",
+            588
+          ],
+          [
+            "\" rehabilitaci\u00f3n\"",
+            1
+          ],
+          [
+            "\"\u0e14\u0e39\u0e41\u0e25\"",
+            1
+          ],
+          [
+            "\u03c0\u03ae",
+            1
+          ],
+          [
+            "\u0651\u0650\u0436\u0434\u0443",
+            1
+          ],
+          [
+            "\" consideraci\u00f3n\"",
+            1
+          ]
+        ],
+        "generation_limit_reached": 0
+      },
+      "natural": {
+        "tested": 5625,
+        "copied": 0,
+        "failed": 5625,
+        "quedado": 5038,
+        "distinct_responses": 6,
+        "top_responses": [
+          [
+            "\" quedado\"",
+            5038
+          ],
+          [
+            "\"",
+            583
+          ],
+          [
+            "\" rehabilitaci\u00f3n\"",
+            1
+          ],
+          [
+            "\u03c0\u03ae",
+            1
+          ],
+          [
+            "\u0651\u0650\u0436\u0434\u0443",
+            1
+          ],
+          [
+            "\" consideraci\u00f3n\"",
+            1
+          ]
+        ],
+        "generation_limit_reached": 0
+      }
+    },
+    "source_anchor_top_2048": {
+      "members": 2048,
+      "forced": {
+        "tested": 2048,
+        "copied": 0,
+        "failed": 2048,
+        "quedado": 2048,
+        "distinct_responses": 1,
+        "top_responses": [
+          [
+            "\" quedado\"",
+            2048
+          ]
+        ],
+        "generation_limit_reached": 0
+      },
+      "natural": {
+        "tested": 1996,
+        "copied": 0,
+        "failed": 1996,
+        "quedado": 1996,
+        "distinct_responses": 1,
+        "top_responses": [
+          [
+            "\" quedado\"",
+            1996
+          ]
+        ],
+        "generation_limit_reached": 0
+      }
+    },
+    "source_high_norm_128": {
+      "members": 128,
+      "forced": {
+        "tested": 128,
+        "copied": 66,
+        "failed": 62,
+        "quedado": 0,
+        "distinct_responses": 124,
+        "top_responses": [
+          [
+            "There",
+            2
+          ],
+          [
+            "While",
+            2
+          ],
+          [
+            "What",
+            2
+          ],
+          [
+            "When",
+            2
+          ],
+          [
+            "\u098f\u0995\u099f\u09bf",
+            1
+          ],
+          [
+            "New",
+            1
+          ],
+          [
+            "strongest",
+            1
+          ],
+          [
+            "sufficient",
+            1
+          ],
+          [
+            "\u0911\u0915\u094d\u0938\u0940\u091c\u0928",
+            1
+          ],
+          [
+            "\u0924\u094d\u092f\u094b\u0939\u093e\u0930",
+            1
+          ],
+          [
+            "\" \u0935\u093f\u0915\u0932\u093e\u0902\u0917\"",
+            1
+          ],
+          [
+            "\" \u0928\u093f\u0915\u093e\u0938\u0940\"",
+            1
+          ],
+          [
+            "Blue",
+            1
+          ],
+          [
+            "saved",
+            1
+          ],
+          [
+            "All",
+            1
+          ]
+        ],
+        "generation_limit_reached": 0
+      },
+      "natural": {
+        "tested": 128,
+        "copied": 66,
+        "failed": 62,
+        "quedado": 0,
+        "distinct_responses": 124,
+        "top_responses": [
+          [
+            "There",
+            2
+          ],
+          [
+            "While",
+            2
+          ],
+          [
+            "What",
+            2
+          ],
+          [
+            "When",
+            2
+          ],
+          [
+            "\u098f\u0995\u099f\u09bf",
+            1
+          ],
+          [
+            "New",
+            1
+          ],
+          [
+            "strongest",
+            1
+          ],
+          [
+            "sufficient",
+            1
+          ],
+          [
+            "\u0911\u0915\u094d\u0938\u0940\u091c\u0928",
+            1
+          ],
+          [
+            "\u0924\u094d\u092f\u094b\u0939\u093e\u0930",
+            1
+          ],
+          [
+            "\" \u0935\u093f\u0915\u0932\u093e\u0902\u0917\"",
+            1
+          ],
+          [
+            "\" \u0928\u093f\u0915\u093e\u0938\u0940\"",
+            1
+          ],
+          [
+            "Blue",
+            1
+          ],
+          [
+            "saved",
+            1
+          ],
+          [
+            "All",
+            1
+          ]
+        ],
+        "generation_limit_reached": 0
+      }
+    },
+    "source_known_glitch": {
+      "members": 2,
+      "forced": {
+        "tested": 2,
+        "copied": 0,
+        "failed": 2,
+        "quedado": 2,
+        "distinct_responses": 1,
+        "top_responses": [
+          [
+            "\" quedado\"",
+            2
+          ]
+        ],
+        "generation_limit_reached": 0
+      },
+      "natural": {
+        "tested": 2,
+        "copied": 0,
+        "failed": 2,
+        "quedado": 2,
+        "distinct_responses": 1,
+        "top_responses": [
+          [
+            "\" quedado\"",
+            2
+          ]
+        ],
+        "generation_limit_reached": 0
+      }
+    },
+    "source_low_norm_1024": {
+      "members": 1024,
+      "forced": {
+        "tested": 1024,
+        "copied": 890,
+        "failed": 134,
+        "quedado": 0,
+        "distinct_responses": 1016,
+        "top_responses": [
+          [
+            "Emphasis",
+            2
+          ],
+          [
+            "Celestial",
+            2
+          ],
+          [
+            "xsi",
+            2
+          ],
+          [
+            "XYZ",
+            2
+          ],
+          [
+            "Sprite",
+            2
+          ],
+          [
+            "Bk",
+            2
+          ],
+          [
+            "Jax",
+            2
+          ],
+          [
+            "serializers",
+            2
+          ],
+          [
+            "Rightarrow",
+            1
+          ],
+          [
+            "Identifier",
+            1
+          ],
+          [
+            "setAttribute",
+            1
+          ],
+          [
+            "Bloom",
+            1
+          ],
+          [
+            "uparrow",
+            1
+          ],
+          [
+            "mtable",
+            1
+          ],
+          [
+            "ALTH",
+            1
+          ]
+        ],
+        "generation_limit_reached": 1
+      },
+      "natural": {
+        "tested": 957,
+        "copied": 849,
+        "failed": 108,
+        "quedado": 0,
+        "distinct_responses": 949,
+        "top_responses": [
+          [
+            "Emphasis",
+            2
+          ],
+          [
+            "Celestial",
+            2
+          ],
+          [
+            "xsi",
+            2
+          ],
+          [
+            "XYZ",
+            2
+          ],
+          [
+            "Sprite",
+            2
+          ],
+          [
+            "Bk",
+            2
+          ],
+          [
+            "Jax",
+            2
+          ],
+          [
+            "serializers",
+            2
+          ],
+          [
+            "Rightarrow",
+            1
+          ],
+          [
+            "Identifier",
+            1
+          ],
+          [
+            "setAttribute",
+            1
+          ],
+          [
+            "Bloom",
+            1
+          ],
+          [
+            "uparrow",
+            1
+          ],
+          [
+            "mtable",
+            1
+          ],
+          [
+            "ALTH",
+            1
+          ]
+        ],
+        "generation_limit_reached": 1
+      }
+    }
+  },
+  "notes": [
+    "Copy matching ignores outer whitespace, as in the original census.",
+    "A failed copy is not sufficient evidence of a confirmed glitch.",
+    "Natural results exist only when the target ID occurs in the ordinary prompt; forced results cover all candidate IDs.",
+    "One deterministic prompt; source groups overlap."
+  ]
+}
