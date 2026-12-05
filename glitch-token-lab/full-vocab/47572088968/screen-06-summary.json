@@ -1,0 +1,10 @@
+{
+  "shard": 6,
+  "expected": 4096,
+  "completed": 4096,
+  "complete": true,
+  "vocab_size": 262145,
+  "model_rows": 262144,
+  "batch_size": 32,
+  "followups": 694
+}
