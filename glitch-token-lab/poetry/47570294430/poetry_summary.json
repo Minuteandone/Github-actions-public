@@ -1,0 +1,935 @@
+{
+  "expected_failure_tokens": 5959,
+  "tested_failure_tokens": 5959,
+  "missing_failure_ids": [],
+  "control_count": 96,
+  "natural_status": {
+    "identical": 5902,
+    "missing_id": 153
+  },
+  "complete": true,
+  "groups": {
+    "correct_control": {
+      "forced": {
+        "tested": 96,
+        "distinct_poems": 76,
+        "contains_quedado": 0,
+        "contains_input": 24,
+        "two_nonempty_lines": 72,
+        "reached_length_limit": 1,
+        "top_exact_poems": [
+          [
+            "",
+            21
+          ],
+          [
+            "A silent form, a whispered grace,\nWhere ancient secrets softly hide.",
+            1
+          ],
+          [
+            "India, a land of dreams,\nWhere stories bloom, softly gleam.",
+            1
+          ],
+          [
+            "Simplified, a world of ease,\nWhere thoughts are easily made.",
+            1
+          ],
+          [
+            "By the way, it's a name,\nA simple, lovely thing.",
+            1
+          ],
+          [
+            "A silent word, a whispered plea,\nA story waiting to be seen.",
+            1
+          ],
+          [
+            "The river flows, a silver thread,\nWhere dreams take flight, and spirits spread.",
+            1
+          ],
+          [
+            "Even, even, even, even, even, even, even, even, even, even, even, even, even, even, even, even, even, even, even, even, even, even, even, even,",
+            1
+          ],
+          [
+            "The oak, a sturdy friend,\nIts branches reach to the end.",
+            1
+          ],
+          [
+            "A shared glance, a silent grace,\nA smile upon a face, a place.",
+            1
+          ]
+        ],
+        "top_words_by_document_frequency": [
+          [
+            "a",
+            74
+          ],
+          [
+            "and",
+            19
+          ],
+          [
+            "silent",
+            18
+          ],
+          [
+            "of",
+            18
+          ],
+          [
+            "the",
+            18
+          ],
+          [
+            "gentle",
+            15
+          ],
+          [
+            "to",
+            13
+          ],
+          [
+            "where",
+            11
+          ],
+          [
+            "grace",
+            11
+          ],
+          [
+            "name",
+            11
+          ],
+          [
+            "world",
+            10
+          ],
+          [
+            "story",
+            10
+          ],
+          [
+            "whispered",
+            9
+          ],
+          [
+            "word",
+            9
+          ],
+          [
+            "tiny",
+            8
+          ],
+          [
+            "dreams",
+            7
+          ],
+          [
+            "plea",
+            7
+          ],
+          [
+            "upon",
+            7
+          ],
+          [
+            "smile",
+            7
+          ],
+          [
+            "vibrant",
+            7
+          ],
+          [
+            "sight",
+            7
+          ],
+          [
+            "in",
+            7
+          ],
+          [
+            "hand",
+            7
+          ],
+          [
+            "s",
+            6
+          ],
+          [
+            "flight",
+            6
+          ],
+          [
+            "take",
+            6
+          ],
+          [
+            "face",
+            6
+          ],
+          [
+            "light",
+            6
+          ],
+          [
+            "fleeting",
+            6
+          ],
+          [
+            "bright",
+            6
+          ],
+          [
+            "softly",
+            5
+          ],
+          [
+            "gleam",
+            5
+          ],
+          [
+            "place",
+            5
+          ],
+          [
+            "sound",
+            5
+          ],
+          [
+            "spark",
+            5
+          ],
+          [
+            "joyful",
+            5
+          ],
+          [
+            "heart",
+            5
+          ],
+          [
+            "secrets",
+            4
+          ],
+          [
+            "land",
+            4
+          ],
+          [
+            "simple",
+            4
+          ]
+        ]
+      },
+      "natural": {
+        "tested": 94,
+        "distinct_poems": 75,
+        "contains_quedado": 0,
+        "contains_input": 23,
+        "two_nonempty_lines": 72,
+        "reached_length_limit": 1,
+        "top_exact_poems": [
+          [
+            "",
+            20
+          ],
+          [
+            "A silent form, a whispered grace,\nWhere ancient secrets softly hide.",
+            1
+          ],
+          [
+            "India, a land of dreams,\nWhere stories bloom, softly gleam.",
+            1
+          ],
+          [
+            "Simplified, a world of ease,\nWhere thoughts are easily made.",
+            1
+          ],
+          [
+            "By the way, it's a name,\nA simple, lovely thing.",
+            1
+          ],
+          [
+            "A silent word, a whispered plea,\nA story waiting to be seen.",
+            1
+          ],
+          [
+            "The river flows, a silver thread,\nWhere dreams take flight, and spirits spread.",
+            1
+          ],
+          [
+            "Even, even, even, even, even, even, even, even, even, even, even, even, even, even, even, even, even, even, even, even, even, even, even, even,",
+            1
+          ],
+          [
+            "The oak, a sturdy friend,\nIts branches reach to the end.",
+            1
+          ],
+          [
+            "A shared glance, a silent grace,\nA smile upon a face, a place.",
+            1
+          ]
+        ],
+        "top_words_by_document_frequency": [
+          [
+            "a",
+            73
+          ],
+          [
+            "of",
+            18
+          ],
+          [
+            "the",
+            18
+          ],
+          [
+            "and",
+            18
+          ],
+          [
+            "silent",
+            17
+          ],
+          [
+            "gentle",
+            15
+          ],
+          [
+            "to",
+            13
+          ],
+          [
+            "where",
+            11
+          ],
+          [
+            "grace",
+            11
+          ],
+          [
+            "name",
+            11
+          ],
+          [
+            "world",
+            10
+          ],
+          [
+            "story",
+            10
+          ],
+          [
+            "word",
+            9
+          ],
+          [
+            "whispered",
+            8
+          ],
+          [
+            "dreams",
+            7
+          ],
+          [
+            "upon",
+            7
+          ],
+          [
+            "smile",
+            7
+          ],
+          [
+            "vibrant",
+            7
+          ],
+          [
+            "tiny",
+            7
+          ],
+          [
+            "sight",
+            7
+          ],
+          [
+            "in",
+            7
+          ],
+          [
+            "s",
+            6
+          ],
+          [
+            "plea",
+            6
+          ],
+          [
+            "flight",
+            6
+          ],
+          [
+            "take",
+            6
+          ],
+          [
+            "face",
+            6
+          ],
+          [
+            "light",
+            6
+          ],
+          [
+            "fleeting",
+            6
+          ],
+          [
+            "bright",
+            6
+          ],
+          [
+            "hand",
+            6
+          ],
+          [
+            "softly",
+            5
+          ],
+          [
+            "gleam",
+            5
+          ],
+          [
+            "place",
+            5
+          ],
+          [
+            "sound",
+            5
+          ],
+          [
+            "spark",
+            5
+          ],
+          [
+            "joyful",
+            5
+          ],
+          [
+            "heart",
+            5
+          ],
+          [
+            "secrets",
+            4
+          ],
+          [
+            "land",
+            4
+          ],
+          [
+            "simple",
+            4
+          ]
+        ]
+      }
+    },
+    "other_failure": {
+      "forced": {
+        "tested": 201,
+        "distinct_poems": 143,
+        "contains_quedado": 0,
+        "contains_input": 21,
+        "two_nonempty_lines": 132,
+        "reached_length_limit": 0,
+        "top_exact_poems": [
+          [
+            "",
+            58
+          ],
+          [
+            "(A)\nThe sun shines bright, a golden hue,\n(B)\nA gentle breeze, a whispered view.",
+            2
+          ],
+          [
+            "Strong, a force unseen,\nA shining, vibrant sheen.",
+            1
+          ],
+          [
+            "A single word, a simple name,\nWords that bloom, a joyful flame.",
+            1
+          ],
+          [
+            "A document, a silent plea,\nA truth revealed, for all to see.",
+            1
+          ],
+          [
+            "A tiny page, a world unseen,\nA name whispered, a vibrant sheen.",
+            1
+          ],
+          [
+            "A place of learning bright,\nWhere knowledge flows in the light.",
+            1
+          ],
+          [
+            "A name, a name, a name,\nWhere family's laughter rings.",
+            1
+          ],
+          [
+            "A constraint, a challenge,\nA path to a brighter day.",
+            1
+          ],
+          [
+            "A whispered name, a gentle sound,\nIn silent halls, where shadows abound.",
+            1
+          ]
+        ],
+        "top_words_by_document_frequency": [
+          [
+            "a",
+            137
+          ],
+          [
+            "the",
+            49
+          ],
+          [
+            "gentle",
+            42
+          ],
+          [
+            "world",
+            31
+          ],
+          [
+            "of",
+            27
+          ],
+          [
+            "and",
+            27
+          ],
+          [
+            "name",
+            23
+          ],
+          [
+            "where",
+            21
+          ],
+          [
+            "whispered",
+            19
+          ],
+          [
+            "vibrant",
+            18
+          ],
+          [
+            "silent",
+            18
+          ],
+          [
+            "word",
+            17
+          ],
+          [
+            "to",
+            17
+          ],
+          [
+            "s",
+            15
+          ],
+          [
+            "simple",
+            14
+          ],
+          [
+            "in",
+            13
+          ],
+          [
+            "light",
+            12
+          ],
+          [
+            "bright",
+            12
+          ],
+          [
+            "hand",
+            12
+          ],
+          [
+            "that",
+            11
+          ],
+          [
+            "dreams",
+            11
+          ],
+          [
+            "breeze",
+            11
+          ],
+          [
+            "grace",
+            11
+          ],
+          [
+            "story",
+            10
+          ],
+          [
+            "is",
+            10
+          ],
+          [
+            "soft",
+            10
+          ],
+          [
+            "tiny",
+            9
+          ],
+          [
+            "heart",
+            9
+          ],
+          [
+            "with",
+            9
+          ],
+          [
+            "across",
+            9
+          ],
+          [
+            "land",
+            9
+          ],
+          [
+            "guiding",
+            8
+          ],
+          [
+            "shining",
+            7
+          ],
+          [
+            "bloom",
+            7
+          ],
+          [
+            "hue",
+            7
+          ],
+          [
+            "joyful",
+            6
+          ],
+          [
+            "all",
+            6
+          ],
+          [
+            "sound",
+            6
+          ],
+          [
+            "stories",
+            6
+          ],
+          [
+            "flight",
+            6
+          ]
+        ]
+      },
+      "natural": {
+        "tested": 184,
+        "distinct_poems": 137,
+        "contains_quedado": 0,
+        "contains_input": 20,
+        "two_nonempty_lines": 129,
+        "reached_length_limit": 0,
+        "top_exact_poems": [
+          [
+            "",
+            48
+          ],
+          [
+            "Strong, a force unseen,\nA shining, vibrant sheen.",
+            1
+          ],
+          [
+            "A single word, a simple name,\nWords that bloom, a joyful flame.",
+            1
+          ],
+          [
+            "A document, a silent plea,\nA truth revealed, for all to see.",
+            1
+          ],
+          [
+            "A tiny page, a world unseen,\nA name whispered, a vibrant sheen.",
+            1
+          ],
+          [
+            "A place of learning bright,\nWhere knowledge flows in the light.",
+            1
+          ],
+          [
+            "A name, a name, a name,\nWhere family's laughter rings.",
+            1
+          ],
+          [
+            "A constraint, a challenge,\nA path to a brighter day.",
+            1
+          ],
+          [
+            "A whispered name, a gentle sound,\nIn silent halls, where shadows abound.",
+            1
+          ],
+          [
+            "Books, a world of stories,\nA gateway to endless dreams.",
+            1
+          ]
+        ],
+        "top_words_by_document_frequency": [
+          [
+            "a",
+            131
+          ],
+          [
+            "the",
+            43
+          ],
+          [
+            "gentle",
+            36
+          ],
+          [
+            "world",
+            30
+          ],
+          [
+            "of",
+            27
+          ],
+          [
+            "and",
+            26
+          ],
+          [
+            "where",
+            21
+          ],
+          [
+            "name",
+            20
+          ],
+          [
+            "vibrant",
+            18
+          ],
+          [
+            "silent",
+            18
+          ],
+          [
+            "to",
+            17
+          ],
+          [
+            "whispered",
+            16
+          ],
+          [
+            "s",
+            15
+          ],
+          [
+            "word",
+            14
+          ],
+          [
+            "in",
+            13
+          ],
+          [
+            "simple",
+            12
+          ],
+          [
+            "light",
+            12
+          ],
+          [
+            "that",
+            11
+          ],
+          [
+            "dreams",
+            11
+          ],
+          [
+            "hand",
+            11
+          ],
+          [
+            "bright",
+            10
+          ],
+          [
+            "story",
+            10
+          ],
+          [
+            "heart",
+            9
+          ],
+          [
+            "with",
+            9
+          ],
+          [
+            "grace",
+            9
+          ],
+          [
+            "across",
+            9
+          ],
+          [
+            "soft",
+            9
+          ],
+          [
+            "land",
+            9
+          ],
+          [
+            "tiny",
+            8
+          ],
+          [
+            "guiding",
+            8
+          ],
+          [
+            "is",
+            8
+          ],
+          [
+            "breeze",
+            8
+          ],
+          [
+            "shining",
+            7
+          ],
+          [
+            "bloom",
+            7
+          ],
+          [
+            "joyful",
+            6
+          ],
+          [
+            "all",
+            6
+          ],
+          [
+            "sound",
+            6
+          ],
+          [
+            "stories",
+            6
+          ],
+          [
+            "flight",
+            6
+          ],
+          [
+            "take",
+            6
+          ]
+        ]
+      }
+    },
+    "quedado": {
+      "forced": {
+        "tested": 5170,
+        "distinct_poems": 1,
+        "contains_quedado": 0,
+        "contains_input": 0,
+        "two_nonempty_lines": 0,
+        "reached_length_limit": 0,
+        "top_exact_poems": [
+          [
+            "",
+            5170
+          ]
+        ],
+        "top_words_by_document_frequency": []
+      },
+      "natural": {
+        "tested": 5040,
+        "distinct_poems": 1,
+        "contains_quedado": 0,
+        "contains_input": 0,
+        "two_nonempty_lines": 0,
+        "reached_length_limit": 0,
+        "top_exact_poems": [
+          [
+            "",
+            5040
+          ]
+        ],
+        "top_words_by_document_frequency": []
+      }
+    },
+    "quote": {
+      "forced": {
+        "tested": 588,
+        "distinct_poems": 1,
+        "contains_quedado": 0,
+        "contains_input": 0,
+        "two_nonempty_lines": 0,
+        "reached_length_limit": 0,
+        "top_exact_poems": [
+          [
+            "",
+            588
+          ]
+        ],
+        "top_words_by_document_frequency": []
+      },
+      "natural": {
+        "tested": 584,
+        "distinct_poems": 1,
+        "contains_quedado": 0,
+        "contains_input": 0,
+        "two_nonempty_lines": 0,
+        "reached_length_limit": 0,
+        "top_exact_poems": [
+          [
+            "",
+            584
+          ]
+        ],
+        "top_words_by_document_frequency": []
+      }
+    }
+  },
+  "notes": [
+    "Substring matches are not semantic interpretation.",
+    "Identical greedy outputs do not imply identical meaning.",
+    "Poems capped at 48 generated tokens.",
+    "Natural prompts missing the target token ID are not counted as natural tests."
+  ]
+}
