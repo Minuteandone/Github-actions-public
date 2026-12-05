@@ -1,5 +1,12 @@
 """Vocabulary census: exact anchor search, bounded candidate clustering, behavioral screen."""
-import copy, csv, gzip, json, os, platform, random
+import copy, csv, gzip, json, os, platform, random, faulthandler, time
+# Prefer ordinary HTTPS downloads and bounded network operations on CI.
+os.environ.setdefault('HF_HUB_DISABLE_XET', '1')
+os.environ.setdefault('HF_HUB_ETAG_TIMEOUT', '20')
+os.environ.setdefault('HF_HUB_DOWNLOAD_TIMEOUT', '60')
+faulthandler.enable()
+faulthandler.dump_traceback_later(120, repeat=True)
+print('Census: importing dependencies', flush=True)
 from collections import Counter, defaultdict
 from pathlib import Path
 import numpy as np
@@ -19,7 +26,14 @@ MAX_CONTROLS = 32
 CONTROL_WORDS = ["sonic", "apple", "banana", "hello", "猫"]
 
 def write_json(name, obj):
-    (OUT / name).write_text(json.dumps(obj, ensure_ascii=True, indent=2, allow_nan=False), encoding="utf-8")
+    tmp = OUT / (name + ".tmp")
+    tmp.write_text(json.dumps(obj, ensure_ascii=True, indent=2, allow_nan=False), encoding="utf-8")
+    tmp.replace(OUT / name)
+
+def stage(name, **details):
+    data = {"stage":name,"unix_time":time.time(),**details}
+    print("Census stage: " + json.dumps(data),flush=True)
+    write_json("stage.json",data)
 
 def components(sim, cutoff):
     n = len(sim)
@@ -41,24 +55,33 @@ def components(sim, cutoff):
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
+    stage("initializing")
     torch.set_num_threads(4)
     torch.manual_seed(0)
     rng = random.Random(42)
-    revision = model_info(MODEL, revision=REVISION).sha
+    stage("resolving_revision")
+    revision = model_info(MODEL, revision=REVISION, timeout=30).sha
+    stage("loading_tokenizer",revision=revision)
     tok = AutoTokenizer.from_pretrained(MODEL, revision=revision)
+    stage("loading_model",revision=revision)
     model = AutoModelForCausalLM.from_pretrained(MODEL, revision=revision, dtype=torch.float32).eval()
+    stage("model_loaded")
     w = model.get_input_embeddings().weight.detach()
     n,d = w.shape
     special = set(tok.all_special_ids)
     valid = np.array([i < len(tok) and i not in special for i in range(n)])
+    stage("embedding_norms",shape=[n,d])
     norms = torch.linalg.vector_norm(w, dim=1).numpy()
     if not np.isfinite(norms).all():
         raise ValueError("Nonfinite embedding norms")
     normalized_seeds = torch.nn.functional.normalize(w[SEEDS], dim=1)
+    stage("anchor_search")
     anchor = np.empty((n,2), dtype=np.float32)
     for lo in range(0,n,8192):
         block = torch.nn.functional.normalize(w[lo:lo+8192], dim=1)
         anchor[lo:lo+len(block)] = (block @ normalized_seeds.T).numpy()
+        if lo % 65536 == 0:
+            print(f"Anchor scan: {min(lo+len(block),n)}/{n}",flush=True)
     anchor = np.clip(anchor,-1,1)
     best = anchor.max(axis=1)
     eligible = np.flatnonzero(valid & (norms > 0))
@@ -75,11 +98,21 @@ def main():
         for i in ids:
             origins[int(i)].add(label)
     candidate_ids = sorted(origins)
+    stage("writing_vocabulary",candidates=len(candidate_ids))
+    with gzip.open(OUT/"vocabulary.csv.gz","wt",encoding="utf-8",newline="") as f:
+        writer = csv.writer(f)
+        writer.writerow(["id","norm","cosine_dfsonic","cosine_U2127A","eligible"])
+        writer.writerows((i,format(float(norms[i]),".9g"),format(float(anchor[i,0]),".9g"),format(float(anchor[i,1]),".9g"),int(valid[i])) for i in range(n))
+    write_json("scan_summary.json",{"embedding_shape":[n,d],"revision":revision,"candidate_count":len(candidate_ids),"anchor_threshold_counts":{str(t):int((best[eligible]>=t).sum()) for t in [.9,.95,.98,.99,.995,.999,.9999,.99999]},"norm_quantiles":{str(q):float(np.quantile(norms[eligible],q)) for q in [0,.001,.01,.05,.25,.5,.75,.95,.99,.999,1]}})
+    stage("clustering")
     # Bound the quadratic clustering pass; all vocabulary scores remain in the census.
     cluster_ids = sorted(set(by_sim[:2048].tolist()+by_norm[:1024].tolist()+by_norm[-128:].tolist()+SEEDS))
     vectors = torch.nn.functional.normalize(w[cluster_ids],dim=1)
     sim = np.clip((vectors @ vectors.T).numpy(),-1,1)
-    group_sets = {str(t):components(sim,t) for t in THRESHOLDS}
+    group_sets = {}
+    for t in THRESHOLDS:
+        stage("clustering_threshold",threshold=t,tokens=len(cluster_ids))
+        group_sets[str(t)] = components(sim,t)
     groups = group_sets[str(0.999)]
     cluster_of = {}
     cluster_rows = []
@@ -101,12 +134,7 @@ def main():
         return {"id":int(i),"text":decoded(i),"embedding_norm":float(norms[i]),
                 "seed_cosines":anchor[i].tolist(),"sources":sorted(origins.get(i,[])),
                 "cluster_0.999":cluster_of.get(i)}
-    # All rows, including special tokens: numeric, compact, independent of selection.
-    with gzip.open(OUT/"vocabulary.csv.gz","wt",encoding="utf-8",newline="") as f:
-        writer = csv.writer(f)
-        writer.writerow(["id","norm","cosine_dfsonic","cosine_U2127A","eligible"])
-        writer.writerows((i,format(float(norms[i]),".9g"),format(float(anchor[i,0]),".9g"),
-                          format(float(anchor[i,1]),".9g"),int(valid[i])) for i in range(n))
+    stage("writing_clusters")
     write_json("clusters.json",{"method":"connected components of cosine-threshold graph; transitive, not necessarily pairwise similar",
         "clustered_tokens":len(cluster_ids),"threshold_counts":{t:{"components":len(gs),"non_singletons":sum(len(g)>1 for g in gs),"largest":len(gs[0])} for t,gs in group_sets.items()},
         "threshold":0.999,"clusters":cluster_rows})
@@ -122,6 +150,7 @@ def main():
         "limitations":["Not a full all-pairs nearest-neighbor search.","Anchor threshold finds seed-like families, not all possible glitches.","Clustering restricted to ranked subset; connected components may chain.","Only selected printable letter-based tokens are behaviorally screened; copying failure alone is not proof of a glitch."]}
     write_json("summary.json",summary)
     print(json.dumps(summary,ensure_ascii=True),flush=True)
+    stage("selecting_behavioral_tests")
     # Representatives from largest components, anchor family and both norm tails.
     candidates = []
     def add(i):
@@ -166,6 +195,7 @@ def main():
     config.temperature=None
     config.cache_implementation="static"
     config.pad_token_id=tok.pad_token_id if tok.pad_token_id is not None else tok.eos_token_id
+    stage("behavioral_testing",candidates=len(candidates),controls=len(controls))
     cases, arrays = [], {}
     reference = None
     for kind, ids in [("candidate",candidates),("control",controls)]:
@@ -204,6 +234,10 @@ def main():
                 "norm_by_layer_target_and_last":torch.linalg.vector_norm(states,dim=-1).tolist(),
                 "cosine_to_dfsonic_by_layer_target_and_last":cos}
             cases.append(case)
+            if len(cases) % 8 == 0:
+                write_json("behavior_partial.json",cases)
+                np.savez_compressed(OUT/"selected_hidden_states_partial.npz",**arrays)
+                stage("behavior_checkpoint",completed=len(cases),total=len(candidates)+len(controls))
             print(json.dumps({"id":i,"kind":kind,"natural":natural_match,"copied":case["trimmed_copy_success"]}),flush=True)
     counts={}
     for kind in ["candidate","control"]:
@@ -218,6 +252,10 @@ def main():
     write_json("summary.json",summary)
     np.savez_compressed(OUT/"selected_hidden_states.npz",**arrays)
     print(json.dumps(counts),flush=True)
+    for name in ["behavior_partial.json","selected_hidden_states_partial.npz"]:
+        (OUT/name).unlink(missing_ok=True)
+    stage("complete",tested=len(cases))
+    faulthandler.cancel_dump_traceback_later()
 
 if __name__=="__main__":
     main()
