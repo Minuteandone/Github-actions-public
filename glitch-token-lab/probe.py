@@ -22,6 +22,7 @@ def main():
     model = AutoModelForCausalLM.from_pretrained(MODEL, revision=revision, dtype=torch.float32).eval()
     gen_config = copy.deepcopy(model.generation_config)
     gen_config.do_sample = False
+    gen_config.cache_implementation = 'static'
     gen_config.top_p = None
     gen_config.top_k = None
     gen_config.temperature = None
@@ -47,14 +48,14 @@ def main():
                 values, indices = scores.topk(10)
                 probs = scores.log_softmax(dim=-1)
                 top = [{"id":int(i), "token":tok.decode([int(i)]), "logit":float(v), "log_probability":float(probs[i])} for i,v in zip(indices,values)]
-                generated = model.generate(**inputs, generation_config=gen_config, max_new_tokens=24)[0,len(ids):].tolist()
+                generated = model.generate(**inputs, generation_config=gen_config, use_model_defaults=False, do_sample=False, cache_implementation='static', max_new_tokens=24)[0,len(ids):].tolist()
             reply = tok.decode(generated, skip_special_tokens=True)
             row = {"key":key,"kind":kind,"text":text,"prompt":prompt,"standalone_ids":tok.encode(text,add_special_tokens=False),"expected_glitch_id":expected,"glitch_positions":positions,"input_ids":ids,"input_tokens":tok.convert_ids_to_tokens(ids),"generated_ids":generated,"reply":reply,"trimmed_match":reply.strip()==text,"first_output_top10":top,"layer_position_norms":np.linalg.norm(states,axis=-1).tolist(),"activation_stats":activation_stats}
             cases.append(row)
             print(json.dumps({"key":key,"reply":reply,"glitch_positions":positions},ensure_ascii=True),flush=True)
     emb = model.get_input_embeddings().weight.detach()
     a,b = [emb[i].float() for _,i in TARGETS]
-    meta = {"model":MODEL,"revision":revision,"torch":torch.__version__,"transformers":transformers.__version__,"python":platform.python_version(),"compute_dtype":"float32","saved_dtype":"float32","axes":["layer_or_embedding","sequence_position","hidden_dimension"],"candidate_embedding_cosine":float(torch.nn.functional.cosine_similarity(a,b,dim=0)),"candidate_embedding_l2":float(torch.linalg.vector_norm(a-b)),"warning":"A missing expected token in the prompt is not a successful reproduction."}
+    meta = {"model":MODEL,"revision":revision,"torch":torch.__version__,"transformers":transformers.__version__,"python":platform.python_version(),"compute_dtype":"float32","saved_dtype":"float32","generation_mode":"greedy","use_model_defaults":False,"cache_implementation":"static","max_new_tokens":24,"axes":["layer_or_embedding","sequence_position","hidden_dimension"],"candidate_embedding_cosine":float(torch.nn.functional.cosine_similarity(a,b,dim=0)),"candidate_embedding_l2":float(torch.linalg.vector_norm(a-b)),"warning":"A missing expected token in the prompt is not a successful reproduction."}
     comparisons = []
     for akey,bkey in [("case_000","case_002"),("case_001","case_003")]:
         x,y = arrays[akey].astype(np.float64), arrays[bkey].astype(np.float64)
