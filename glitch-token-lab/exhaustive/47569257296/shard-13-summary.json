@@ -1,0 +1,18 @@
+{
+  "shard": 13,
+  "expected": 432,
+  "completed": 432,
+  "complete": true,
+  "model": "google/gemma-3-270m-it",
+  "revision": "ac82b4e820549b854eebf28ce6dedaf9fdfa17b3",
+  "batch_size": 12,
+  "natural_status": {
+    "natural_prompt_missing_id": 12,
+    "identical": 420
+  },
+  "forced_copy": 55,
+  "forced_quedado": 332,
+  "natural_tested": 420,
+  "natural_copy": 52,
+  "natural_quedado": 324
+}
