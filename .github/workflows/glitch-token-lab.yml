@@ -27,7 +27,8 @@ jobs:
         run: |
           if [ -z "$HF_TOKEN" ]; then
             echo "ready=false" >> "$GITHUB_OUTPUT"
-            echo "::warning::HF_TOKEN is missing. Accept the official Gemma terms and add an authorized read token to run this experiment."
+            echo "::error::HF_TOKEN is missing. Accept the official Gemma terms and add an authorized read token to run this experiment."
+            exit 1
           else
             echo "ready=true" >> "$GITHUB_OUTPUT"
           fi
