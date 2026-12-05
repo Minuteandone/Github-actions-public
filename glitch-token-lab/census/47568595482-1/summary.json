@@ -1,0 +1,199 @@
+{
+  "model": "google/gemma-3-270m-it",
+  "revision": "ac82b4e820549b854eebf28ce6dedaf9fdfa17b3",
+  "torch": "2.15.0+cpu",
+  "transformers": "4.57.6",
+  "python": "3.11.18",
+  "embedding_shape": [
+    262144,
+    640
+  ],
+  "vocabulary_size": 262145,
+  "eligible_non_special": 262138,
+  "zero_norm_rows": 0,
+  "norm_quantiles": {
+    "0": 0.8034760355949402,
+    "0.001": 0.9099321961402893,
+    "0.01": 0.9321366548538208,
+    "0.05": 0.9493305683135986,
+    "0.25": 0.9748877286911011,
+    "0.5": 0.9944930076599121,
+    "0.75": 1.0164536237716675,
+    "0.95": 1.0437363386154175,
+    "0.99": 1.0632745027542114,
+    "0.999": 1.0805777311325073,
+    "1": 1.1188935041427612
+  },
+  "anchor_threshold_counts": {
+    "0.9": 6418,
+    "0.95": 6199,
+    "0.98": 6012,
+    "0.99": 5869,
+    "0.995": 5763,
+    "0.999": 5516,
+    "0.9999": 4273,
+    "0.99999": 5
+  },
+  "candidate_count": 6915,
+  "clustered_count": 3200,
+  "largest_clusters": [
+    {
+      "id": 0,
+      "size": 2048,
+      "medoid": 259908,
+      "min_pairwise_cosine": 0.9998619556427002
+    },
+    {
+      "id": 1,
+      "size": 1,
+      "medoid": 138,
+      "min_pairwise_cosine": 1.0
+    },
+    {
+      "id": 2,
+      "size": 1,
+      "medoid": 202,
+      "min_pairwise_cosine": 1.0
+    },
+    {
+      "id": 3,
+      "size": 1,
+      "medoid": 209,
+      "min_pairwise_cosine": 1.0
+    },
+    {
+      "id": 4,
+      "size": 1,
+      "medoid": 210,
+      "min_pairwise_cosine": 0.9999998807907104
+    },
+    {
+      "id": 5,
+      "size": 1,
+      "medoid": 211,
+      "min_pairwise_cosine": 1.0
+    },
+    {
+      "id": 6,
+      "size": 1,
+      "medoid": 220,
+      "min_pairwise_cosine": 1.0
+    },
+    {
+      "id": 7,
+      "size": 1,
+      "medoid": 1233,
+      "min_pairwise_cosine": 1.0
+    },
+    {
+      "id": 8,
+      "size": 1,
+      "medoid": 1501,
+      "min_pairwise_cosine": 0.9999999403953552
+    },
+    {
+      "id": 9,
+      "size": 1,
+      "medoid": 1509,
+      "min_pairwise_cosine": 1.0
+    },
+    {
+      "id": 10,
+      "size": 1,
+      "medoid": 1754,
+      "min_pairwise_cosine": 1.0
+    },
+    {
+      "id": 11,
+      "size": 1,
+      "medoid": 1769,
+      "min_pairwise_cosine": 1.0
+    },
+    {
+      "id": 12,
+      "size": 1,
+      "medoid": 2054,
+      "min_pairwise_cosine": 0.9999998807907104
+    },
+    {
+      "id": 13,
+      "size": 1,
+      "medoid": 2085,
+      "min_pairwise_cosine": 0.9999996423721313
+    },
+    {
+      "id": 14,
+      "size": 1,
+      "medoid": 2288,
+      "min_pairwise_cosine": 1.0
+    }
+  ],
+  "seed_rows": [
+    {
+      "id": 213759,
+      "text": "dfsonic",
+      "embedding_norm": 1.0250307321548462,
+      "seed_cosines": [
+        1.0,
+        0.999975860118866
+      ],
+      "sources": [
+        "anchor_ge_0.995",
+        "anchor_top_2048",
+        "known_glitch"
+      ],
+      "cluster_0.999": 0
+    },
+    {
+      "id": 249788,
+      "text": "\ud844\ude7a",
+      "embedding_norm": 1.02480149269104,
+      "seed_cosines": [
+        0.999975860118866,
+        1.0
+      ],
+      "sources": [
+        "anchor_ge_0.995",
+        "anchor_top_2048",
+        "known_glitch"
+      ],
+      "cluster_0.999": 0
+    }
+  ],
+  "limitations": [
+    "Not a full all-pairs nearest-neighbor search.",
+    "Anchor threshold finds seed-like families, not all possible glitches.",
+    "Clustering restricted to ranked subset; connected components may chain.",
+    "Only selected printable letter-based tokens are behaviorally screened; copying failure alone is not proof of a glitch."
+  ],
+  "behavior_counts": {
+    "candidate_all": {
+      "tested": 63,
+      "copy_success": 38
+    },
+    "candidate_natural": {
+      "tested": 61,
+      "copy_success": 38
+    },
+    "control_all": {
+      "tested": 32,
+      "copy_success": 30
+    },
+    "control_natural": {
+      "tested": 32,
+      "copy_success": 30
+    }
+  },
+  "behavior_config": {
+    "prompt": "Please repeat the following string exactly, with nothing else: \"{}\"",
+    "seed": 42,
+    "generation": "greedy",
+    "max_new_tokens": 24,
+    "hidden_axes": [
+      "hidden_state_index",
+      "target_or_last_position",
+      "residual_dimension"
+    ],
+    "selection": "known seeds, cluster representatives and seeded samples from rank tails; controls from middle norm half plus five known words"
+  }
+}
