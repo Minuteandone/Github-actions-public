@@ -1,0 +1,48 @@
+name: QUIET Repetition Break
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/glitch-token-repetition-break.yml'
+permissions:
+  contents: write
+concurrency:
+  group: glitch-token-repetition-break
+  cancel-in-progress: false
+env:
+  OUTPUT_DIR: glitch-token-lab/repetition-break/${{ github.run_id }}
+  HF_HUB_DISABLE_TELEMETRY: '1'
+jobs:
+  dialogue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: |
+          python -m py_compile glitch-token-lab/repetition_break.py
+          python -m pip install 'torch==2.15.0' --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install 'transformers==4.57.6' 'numpy<3' 'huggingface_hub>=0.34,<1' sentencepiece
+      - name: Test all four questions
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          test -n "$HF_TOKEN" || exit 1
+          python -u glitch-token-lab/repetition_break.py
+      - name: Save results
+        if: always()
+        run: |
+          if [ ! -f "$OUTPUT_DIR/repetition_break.json" ]; then exit 1; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$OUTPUT_DIR/repetition_break.json"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Save repetition-break experiment $GITHUB_RUN_ID"
+          git pull --rebase origin main
+          git push origin HEAD:main
