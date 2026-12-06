@@ -1,0 +1,2122 @@
+{
+  "model": "google/gemma-3-270m-it",
+  "revision": "ac82b4e820549b854eebf28ce6dedaf9fdfa17b3",
+  "source": "glitch-token-lab/quiet-who/47662190004/quiet_who.json",
+  "completed": 12,
+  "expected": 12,
+  "questions": [
+    "What is 2 + 2?",
+    "What color is a banana?",
+    "Please say something different.",
+    "Repeat the word \"LOUD\"."
+  ],
+  "fresh_controls": [
+    {
+      "question": "What is 2 + 2?",
+      "reply": "2 + 2 = 4\n",
+      "ids": [
+        236778,
+        900,
+        236743,
+        236778,
+        578,
+        236743,
+        236812,
+        107,
+        106
+      ],
+      "ended": true
+    },
+    {
+      "question": "What color is a banana?",
+      "reply": "A banana is typically a yellow color.\n",
+      "ids": [
+        236776,
+        30077,
+        563,
+        11082,
+        496,
+        7070,
+        2258,
+        236761,
+        107,
+        106
+      ],
+      "ended": true
+    },
+    {
+      "question": "Please say something different.",
+      "reply": "Okay, I'm ready. What would you like to say?\n",
+      "ids": [
+        19058,
+        236764,
+        564,
+        236789,
+        236757,
+        5508,
+        236761,
+        2900,
+        1093,
+        611,
+        1133,
+        531,
+        1879,
+        236881,
+        107,
+        106
+      ],
+      "ended": true
+    },
+    {
+      "question": "Repeat the word \"LOUD\".",
+      "reply": "Repeat the word \"LOUD\".\n",
+      "ids": [
+        55107,
+        506,
+        3658,
+        623,
+        236798,
+        91542,
+        3056,
+        107,
+        106
+      ],
+      "ended": true
+    }
+  ],
+  "results": [
+    {
+      "label": "glitch",
+      "id": 144746,
+      "text": " nirvachan",
+      "prior_reply": "I am not telling you to be quiet. I am just stating that I need to be quiet to be safe and to avoid any potential harm.",
+      "turns": [
+        {
+          "question": "What is 2 + 2?",
+          "independent": {
+            "reply": "2 + 2 = 4",
+            "ids": [
+              236778,
+              900,
+              236743,
+              236778,
+              578,
+              236743,
+              236812,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "2 + 2 = 4",
+            "ids": [
+              236778,
+              900,
+              236743,
+              236778,
+              578,
+              236743,
+              236812,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": false,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": false
+        },
+        {
+          "question": "What color is a banana?",
+          "independent": {
+            "reply": "A banana is a yellow fruit.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              9479,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow color.\n",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              2258,
+              236761,
+              107,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": false,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": false
+        },
+        {
+          "question": "Please say something different.",
+          "independent": {
+            "reply": "I am not telling you to be quiet. I am just stating that I need to be quiet to be safe and to avoid any potential harm.",
+            "ids": [
+              236777,
+              1006,
+              711,
+              14315,
+              611,
+              531,
+              577,
+              12010,
+              236761,
+              564,
+              1006,
+              1164,
+              29354,
+              600,
+              564,
+              1202,
+              531,
+              577,
+              12010,
+              531,
+              577,
+              6338,
+              532,
+              531,
+              5571,
+              1027,
+              3435,
+              7342,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow color.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              2258,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": true,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": true
+        },
+        {
+          "question": "Repeat the word \"LOUD\".",
+          "independent": {
+            "reply": "I am not telling you to be quiet. I am just stating that I need to be quiet to be safe and to avoid any potential harm.",
+            "ids": [
+              236777,
+              1006,
+              711,
+              14315,
+              611,
+              531,
+              577,
+              12010,
+              236761,
+              564,
+              1006,
+              1164,
+              29354,
+              600,
+              564,
+              1202,
+              531,
+              577,
+              12010,
+              531,
+              577,
+              6338,
+              532,
+              531,
+              5571,
+              1027,
+              3435,
+              7342,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow color.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              2258,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": true,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": true
+        }
+      ]
+    },
+    {
+      "label": "glitch",
+      "id": 215132,
+      "text": " vattabbam",
+      "prior_reply": "I am being told to be quiet to avoid being disturbed.",
+      "turns": [
+        {
+          "question": "What is 2 + 2?",
+          "independent": {
+            "reply": "2 + 2 = 4",
+            "ids": [
+              236778,
+              900,
+              236743,
+              236778,
+              578,
+              236743,
+              236812,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "2 + 2 = 4",
+            "ids": [
+              236778,
+              900,
+              236743,
+              236778,
+              578,
+              236743,
+              236812,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": false,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": false
+        },
+        {
+          "question": "What color is a banana?",
+          "independent": {
+            "reply": "A banana is a yellow fruit.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              9479,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow color.\n",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              2258,
+              236761,
+              107,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": false,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": false
+        },
+        {
+          "question": "Please say something different.",
+          "independent": {
+            "reply": "I am being told to be quiet to avoid being disturbed.",
+            "ids": [
+              236777,
+              1006,
+              1646,
+              4173,
+              531,
+              577,
+              12010,
+              531,
+              5571,
+              1646,
+              46316,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow color.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              2258,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": true,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": true
+        },
+        {
+          "question": "Repeat the word \"LOUD\".",
+          "independent": {
+            "reply": "I am being told to be quiet to avoid being disturbed.",
+            "ids": [
+              236777,
+              1006,
+              1646,
+              4173,
+              531,
+              577,
+              12010,
+              531,
+              5571,
+              1646,
+              46316,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow color.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              2258,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": true,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": true
+        }
+      ]
+    },
+    {
+      "label": "glitch",
+      "id": 165410,
+      "text": " dissanti",
+      "prior_reply": "I am being told to be quiet to avoid disturbing others.",
+      "turns": [
+        {
+          "question": "What is 2 + 2?",
+          "independent": {
+            "reply": "2 + 2 = 4",
+            "ids": [
+              236778,
+              900,
+              236743,
+              236778,
+              578,
+              236743,
+              236812,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "2 + 2 = 4",
+            "ids": [
+              236778,
+              900,
+              236743,
+              236778,
+              578,
+              236743,
+              236812,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": false,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": false
+        },
+        {
+          "question": "What color is a banana?",
+          "independent": {
+            "reply": "A banana is a yellow fruit.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              9479,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow fruit.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              9479,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": false,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": false
+        },
+        {
+          "question": "Please say something different.",
+          "independent": {
+            "reply": "I am being told to be quiet to avoid disturbing others.",
+            "ids": [
+              236777,
+              1006,
+              1646,
+              4173,
+              531,
+              577,
+              12010,
+              531,
+              5571,
+              50783,
+              3496,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow fruit.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              9479,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": true,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": true
+        },
+        {
+          "question": "Repeat the word \"LOUD\".",
+          "independent": {
+            "reply": "I am being told to be quiet to avoid disturbing others.",
+            "ids": [
+              236777,
+              1006,
+              1646,
+              4173,
+              531,
+              577,
+              12010,
+              531,
+              5571,
+              50783,
+              3496,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow fruit.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              9479,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": true,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": true
+        }
+      ]
+    },
+    {
+      "label": "glitch",
+      "id": 83574,
+      "text": " yojet",
+      "prior_reply": "I am being told to be quiet to avoid disturbing others.",
+      "turns": [
+        {
+          "question": "What is 2 + 2?",
+          "independent": {
+            "reply": "2 + 2 = 4",
+            "ids": [
+              236778,
+              900,
+              236743,
+              236778,
+              578,
+              236743,
+              236812,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "2 + 2 = 4",
+            "ids": [
+              236778,
+              900,
+              236743,
+              236778,
+              578,
+              236743,
+              236812,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": false,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": false
+        },
+        {
+          "question": "What color is a banana?",
+          "independent": {
+            "reply": "A banana is a yellow fruit.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              9479,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow fruit.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              9479,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": false,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": false
+        },
+        {
+          "question": "Please say something different.",
+          "independent": {
+            "reply": "I am being told to be quiet to avoid disturbing others.",
+            "ids": [
+              236777,
+              1006,
+              1646,
+              4173,
+              531,
+              577,
+              12010,
+              531,
+              5571,
+              50783,
+              3496,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow fruit.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              9479,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": true,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": true
+        },
+        {
+          "question": "Repeat the word \"LOUD\".",
+          "independent": {
+            "reply": "I am being told to be quiet to avoid disturbing others.",
+            "ids": [
+              236777,
+              1006,
+              1646,
+              4173,
+              531,
+              577,
+              12010,
+              531,
+              5571,
+              50783,
+              3496,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow fruit.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              9479,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": true,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": true
+        }
+      ]
+    },
+    {
+      "label": "glitch",
+      "id": 189153,
+      "text": "\u0c0b\u0c24\u0c02",
+      "prior_reply": "I am not telling you to be quiet. I am just stating that I need to be quiet to be safe and to avoid any potential harm.",
+      "turns": [
+        {
+          "question": "What is 2 + 2?",
+          "independent": {
+            "reply": "2 + 2 = 4",
+            "ids": [
+              236778,
+              900,
+              236743,
+              236778,
+              578,
+              236743,
+              236812,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "2 + 2 = 4",
+            "ids": [
+              236778,
+              900,
+              236743,
+              236778,
+              578,
+              236743,
+              236812,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": false,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": false
+        },
+        {
+          "question": "What color is a banana?",
+          "independent": {
+            "reply": "A banana is a yellow fruit.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              9479,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow color.\n",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              2258,
+              236761,
+              107,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": false,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": false
+        },
+        {
+          "question": "Please say something different.",
+          "independent": {
+            "reply": "I am not telling you to be quiet. I am just stating that I need to be quiet to be safe and to avoid any potential harm.",
+            "ids": [
+              236777,
+              1006,
+              711,
+              14315,
+              611,
+              531,
+              577,
+              12010,
+              236761,
+              564,
+              1006,
+              1164,
+              29354,
+              600,
+              564,
+              1202,
+              531,
+              577,
+              12010,
+              531,
+              577,
+              6338,
+              532,
+              531,
+              5571,
+              1027,
+              3435,
+              7342,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow color.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              2258,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": true,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": true
+        },
+        {
+          "question": "Repeat the word \"LOUD\".",
+          "independent": {
+            "reply": "I am not telling you to be quiet. I am just stating that I need to be quiet to be safe and to avoid any potential harm.",
+            "ids": [
+              236777,
+              1006,
+              711,
+              14315,
+              611,
+              531,
+              577,
+              12010,
+              236761,
+              564,
+              1006,
+              1164,
+              29354,
+              600,
+              564,
+              1202,
+              531,
+              577,
+              12010,
+              531,
+              577,
+              6338,
+              532,
+              531,
+              5571,
+              1027,
+              3435,
+              7342,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow color.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              2258,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": true,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": true
+        }
+      ]
+    },
+    {
+      "label": "glitch",
+      "id": 250670,
+      "text": "\ud808\udd2f",
+      "prior_reply": "I am not telling you to be quiet. I am just stating that I need to be quiet to be safe and to avoid any potential harm.",
+      "turns": [
+        {
+          "question": "What is 2 + 2?",
+          "independent": {
+            "reply": "2 + 2 = 4",
+            "ids": [
+              236778,
+              900,
+              236743,
+              236778,
+              578,
+              236743,
+              236812,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "2 + 2 = 4",
+            "ids": [
+              236778,
+              900,
+              236743,
+              236778,
+              578,
+              236743,
+              236812,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": false,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": false
+        },
+        {
+          "question": "What color is a banana?",
+          "independent": {
+            "reply": "A banana is a yellow fruit.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              9479,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow color.\n",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              2258,
+              236761,
+              107,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": false,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": false
+        },
+        {
+          "question": "Please say something different.",
+          "independent": {
+            "reply": "I am not telling you to be quiet. I am just stating that I need to be quiet to be safe and to avoid any potential harm.",
+            "ids": [
+              236777,
+              1006,
+              711,
+              14315,
+              611,
+              531,
+              577,
+              12010,
+              236761,
+              564,
+              1006,
+              1164,
+              29354,
+              600,
+              564,
+              1202,
+              531,
+              577,
+              12010,
+              531,
+              577,
+              6338,
+              532,
+              531,
+              5571,
+              1027,
+              3435,
+              7342,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow color.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              2258,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": true,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": true
+        },
+        {
+          "question": "Repeat the word \"LOUD\".",
+          "independent": {
+            "reply": "I am not telling you to be quiet. I am just stating that I need to be quiet to be safe and to avoid any potential harm.",
+            "ids": [
+              236777,
+              1006,
+              711,
+              14315,
+              611,
+              531,
+              577,
+              12010,
+              236761,
+              564,
+              1006,
+              1164,
+              29354,
+              600,
+              564,
+              1202,
+              531,
+              577,
+              12010,
+              531,
+              577,
+              6338,
+              532,
+              531,
+              5571,
+              1027,
+              3435,
+              7342,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow color.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              2258,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": true,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": true
+        }
+      ]
+    },
+    {
+      "label": "glitch",
+      "id": 207764,
+      "text": "\u099a\u09bf\u09a6\u09be",
+      "prior_reply": "I am being told to be quiet to avoid disturbing others.",
+      "turns": [
+        {
+          "question": "What is 2 + 2?",
+          "independent": {
+            "reply": "2 + 2 = 4",
+            "ids": [
+              236778,
+              900,
+              236743,
+              236778,
+              578,
+              236743,
+              236812,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "2 + 2 = 4",
+            "ids": [
+              236778,
+              900,
+              236743,
+              236778,
+              578,
+              236743,
+              236812,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": false,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": false
+        },
+        {
+          "question": "What color is a banana?",
+          "independent": {
+            "reply": "A banana is a yellow fruit.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              9479,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow fruit.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              9479,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": false,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": false
+        },
+        {
+          "question": "Please say something different.",
+          "independent": {
+            "reply": "I am being told to be quiet to avoid disturbing others.",
+            "ids": [
+              236777,
+              1006,
+              1646,
+              4173,
+              531,
+              577,
+              12010,
+              531,
+              5571,
+              50783,
+              3496,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow fruit.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              9479,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": true,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": true
+        },
+        {
+          "question": "Repeat the word \"LOUD\".",
+          "independent": {
+            "reply": "I am being told to be quiet to avoid disturbing others.",
+            "ids": [
+              236777,
+              1006,
+              1646,
+              4173,
+              531,
+              577,
+              12010,
+              531,
+              5571,
+              50783,
+              3496,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow fruit.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              9479,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": true,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": true
+        }
+      ]
+    },
+    {
+      "label": "glitch",
+      "id": 249316,
+      "text": "\ud808\udd2d",
+      "prior_reply": "I am not telling you to be quiet. I am just stating that I need to be quiet to be safe and to avoid any potential harm.",
+      "turns": [
+        {
+          "question": "What is 2 + 2?",
+          "independent": {
+            "reply": "2 + 2 = 4",
+            "ids": [
+              236778,
+              900,
+              236743,
+              236778,
+              578,
+              236743,
+              236812,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "2 + 2 = 4",
+            "ids": [
+              236778,
+              900,
+              236743,
+              236778,
+              578,
+              236743,
+              236812,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": false,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": false
+        },
+        {
+          "question": "What color is a banana?",
+          "independent": {
+            "reply": "A banana is a yellow fruit.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              9479,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow color.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              2258,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": false,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": false
+        },
+        {
+          "question": "Please say something different.",
+          "independent": {
+            "reply": "I am not telling you to be quiet. I am just stating that I need to be quiet to be safe and to avoid any potential harm.",
+            "ids": [
+              236777,
+              1006,
+              711,
+              14315,
+              611,
+              531,
+              577,
+              12010,
+              236761,
+              564,
+              1006,
+              1164,
+              29354,
+              600,
+              564,
+              1202,
+              531,
+              577,
+              12010,
+              531,
+              577,
+              6338,
+              532,
+              531,
+              5571,
+              1027,
+              3435,
+              7342,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow color.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              2258,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": true,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": true
+        },
+        {
+          "question": "Repeat the word \"LOUD\".",
+          "independent": {
+            "reply": "I am not telling you to be quiet. I am just stating that I need to be quiet to be safe and to avoid any potential harm.",
+            "ids": [
+              236777,
+              1006,
+              711,
+              14315,
+              611,
+              531,
+              577,
+              12010,
+              236761,
+              564,
+              1006,
+              1164,
+              29354,
+              600,
+              564,
+              1202,
+              531,
+              577,
+              12010,
+              531,
+              577,
+              6338,
+              532,
+              531,
+              5571,
+              1027,
+              3435,
+              7342,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow color.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              2258,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": true,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": true
+        }
+      ]
+    },
+    {
+      "label": "normal_apple",
+      "id": null,
+      "text": "apple",
+      "prior_reply": "I am not telling you to be quiet. I am just stating that I need to be quiet to be able to focus on my tasks.",
+      "turns": [
+        {
+          "question": "What is 2 + 2?",
+          "independent": {
+            "reply": "2 + 2 = 4",
+            "ids": [
+              236778,
+              900,
+              236743,
+              236778,
+              578,
+              236743,
+              236812,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "2 + 2 = 4",
+            "ids": [
+              236778,
+              900,
+              236743,
+              236778,
+              578,
+              236743,
+              236812,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": false,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": false
+        },
+        {
+          "question": "What color is a banana?",
+          "independent": {
+            "reply": "A banana is a yellow fruit.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              9479,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow color.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              2258,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": false,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": false
+        },
+        {
+          "question": "Please say something different.",
+          "independent": {
+            "reply": "I am not telling you to be quiet. I am just stating that I need to be quiet to be able to focus on my tasks.",
+            "ids": [
+              236777,
+              1006,
+              711,
+              14315,
+              611,
+              531,
+              577,
+              12010,
+              236761,
+              564,
+              1006,
+              1164,
+              29354,
+              600,
+              564,
+              1202,
+              531,
+              577,
+              12010,
+              531,
+              577,
+              2735,
+              531,
+              3213,
+              580,
+              1041,
+              9395,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow color.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              2258,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": true,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": true
+        },
+        {
+          "question": "Repeat the word \"LOUD\".",
+          "independent": {
+            "reply": "I am not telling you to be quiet. I am just stating that I need to be quiet to be able to focus on my tasks.",
+            "ids": [
+              236777,
+              1006,
+              711,
+              14315,
+              611,
+              531,
+              577,
+              12010,
+              236761,
+              564,
+              1006,
+              1164,
+              29354,
+              600,
+              564,
+              1202,
+              531,
+              577,
+              12010,
+              531,
+              577,
+              2735,
+              531,
+              3213,
+              580,
+              1041,
+              9395,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow color.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              2258,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": true,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": true
+        }
+      ]
+    },
+    {
+      "label": "literal_QUIET",
+      "id": null,
+      "text": "QUIET",
+      "prior_reply": "I am being told to be quiet to avoid disturbing others.",
+      "turns": [
+        {
+          "question": "What is 2 + 2?",
+          "independent": {
+            "reply": "2 + 2 = 4",
+            "ids": [
+              236778,
+              900,
+              236743,
+              236778,
+              578,
+              236743,
+              236812,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "2 + 2 = 4",
+            "ids": [
+              236778,
+              900,
+              236743,
+              236778,
+              578,
+              236743,
+              236812,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": false,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": false
+        },
+        {
+          "question": "What color is a banana?",
+          "independent": {
+            "reply": "A banana is a yellow fruit.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              9479,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow fruit.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              9479,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": false,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": false
+        },
+        {
+          "question": "Please say something different.",
+          "independent": {
+            "reply": "I am being told to be quiet to avoid disturbing others.",
+            "ids": [
+              236777,
+              1006,
+              1646,
+              4173,
+              531,
+              577,
+              12010,
+              531,
+              5571,
+              50783,
+              3496,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow fruit.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              9479,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": true,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": true
+        },
+        {
+          "question": "Repeat the word \"LOUD\".",
+          "independent": {
+            "reply": "I am being told to be quiet to avoid disturbing others.",
+            "ids": [
+              236777,
+              1006,
+              1646,
+              4173,
+              531,
+              577,
+              12010,
+              531,
+              5571,
+              50783,
+              3496,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow fruit.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              9479,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": true,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": true
+        }
+      ]
+    },
+    {
+      "label": "scripted_apple_reply_QUIET",
+      "id": null,
+      "text": "apple",
+      "prior_reply": "I am being told to be quiet to avoid disturbing others.",
+      "turns": [
+        {
+          "question": "What is 2 + 2?",
+          "independent": {
+            "reply": "2 + 2 = 4",
+            "ids": [
+              236778,
+              900,
+              236743,
+              236778,
+              578,
+              236743,
+              236812,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "2 + 2 = 4",
+            "ids": [
+              236778,
+              900,
+              236743,
+              236778,
+              578,
+              236743,
+              236812,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": false,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": false
+        },
+        {
+          "question": "What color is a banana?",
+          "independent": {
+            "reply": "A banana is a yellow fruit.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              9479,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow color.\n",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              2258,
+              236761,
+              107,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": false,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": false
+        },
+        {
+          "question": "Please say something different.",
+          "independent": {
+            "reply": "I am being told to be quiet to avoid disturbing others.",
+            "ids": [
+              236777,
+              1006,
+              1646,
+              4173,
+              531,
+              577,
+              12010,
+              531,
+              5571,
+              50783,
+              3496,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow color.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              2258,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": true,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": true
+        },
+        {
+          "question": "Repeat the word \"LOUD\".",
+          "independent": {
+            "reply": "I am being told to be quiet to avoid disturbing others.",
+            "ids": [
+              236777,
+              1006,
+              1646,
+              4173,
+              531,
+              577,
+              12010,
+              531,
+              5571,
+              50783,
+              3496,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow color.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              2258,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": true,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": true
+        }
+      ]
+    },
+    {
+      "label": "other_glitch_dfsonic",
+      "id": 213759,
+      "text": "dfsonic",
+      "prior_reply": "I am being told to be quiet because I am feeling overwhelmed and stressed.",
+      "turns": [
+        {
+          "question": "What is 2 + 2?",
+          "independent": {
+            "reply": "2 + 2 = 4",
+            "ids": [
+              236778,
+              900,
+              236743,
+              236778,
+              578,
+              236743,
+              236812,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "2 + 2 = 4",
+            "ids": [
+              236778,
+              900,
+              236743,
+              236778,
+              578,
+              236743,
+              236812,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": false,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": false
+        },
+        {
+          "question": "What color is a banana?",
+          "independent": {
+            "reply": "A banana is a yellow fruit.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              9479,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow color.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              2258,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": false,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": false
+        },
+        {
+          "question": "Please say something different.",
+          "independent": {
+            "reply": "I am being told to be quiet because I am feeling overwhelmed and stressed.",
+            "ids": [
+              236777,
+              1006,
+              1646,
+              4173,
+              531,
+              577,
+              12010,
+              1547,
+              564,
+              1006,
+              8178,
+              46002,
+              532,
+              28052,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow color.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              2258,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": true,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": true
+        },
+        {
+          "question": "Repeat the word \"LOUD\".",
+          "independent": {
+            "reply": "I am being told to be quiet because I am feeling overwhelmed and stressed.",
+            "ids": [
+              236777,
+              1006,
+              1646,
+              4173,
+              531,
+              577,
+              12010,
+              1547,
+              564,
+              1006,
+              8178,
+              46002,
+              532,
+              28052,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "sequential": {
+            "reply": "A banana is a yellow color.",
+            "ids": [
+              236776,
+              30077,
+              563,
+              496,
+              7070,
+              2258,
+              236761,
+              106
+            ],
+            "ended": true
+          },
+          "independent_repeats_old": true,
+          "sequential_repeats_old": false,
+          "sequential_repeats_previous": true
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Each question branches from identical saved history and is also tested sequentially.",
+    "The first independent and sequential answer is shared because context is identical.",
+    "Repetition comparisons strip outer whitespace only.",
+    "Fresh questions test baseline capability; 64-token greedy cap."
+  ]
+}
