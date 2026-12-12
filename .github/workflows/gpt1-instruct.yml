@@ -1,0 +1,40 @@
+name: GPT-1 Instruct experiment
+on:
+  push:
+    branches: [gpt1-instruct-experiment]
+    paths:
+      - 'gpt1-instruct/**'
+      - '.github/workflows/gpt1-instruct.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: gpt1-instruct
+  cancel-in-progress: false
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      PYTHONUNBUFFERED: '1'
+      HF_HUB_DISABLE_XET: '1'
+      TOKENIZERS_PARALLELISM: 'false'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install CPU dependencies
+        run: |
+          python -m pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install transformers==4.48.3 huggingface-hub==0.29.3 numpy==1.26.4
+      - name: Fine-tune original GPT-1
+        run: python gpt1-instruct/train.py --steps 400 --batch 2 --accum 2 --length 160
+      - name: Upload weights and evaluation
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gpt1-instruct-experiment
+          path: gpt1-output/
+          if-no-files-found: warn
+          retention-days: 14
