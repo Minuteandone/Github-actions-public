@@ -1,0 +1,35 @@
+name: PyDraw WordNet retrieval
+on:
+  push:
+    branches: [pydraw-wordnet]
+    paths: ['.github/workflows/pydraw-wordnet.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  retrieve:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install nltk
+      - name: Retrieve and verify corpus
+        run: |
+          python - <<'PY'
+          import nltk, pathlib, hashlib
+          root=pathlib.Path('nltk_data')
+          for corpus in ('wordnet','omw-1.4'):
+              assert nltk.download(corpus, download_dir=str(root), raise_on_error=True)
+          nltk.data.path.insert(0,str(root.resolve()))
+          from nltk.corpus import wordnet as wn
+          print("WordNet synsets:",len(list(wn.all_synsets())))
+          print("drift:",wn.synset('drift.v.01').definition())
+          for p in root.rglob('*.zip'):
+              print(p, p.stat().st_size, hashlib.sha256(p.read_bytes()).hexdigest())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pydraw-wordnet-data
+          path: nltk_data/corpora/*.zip
+          if-no-files-found: error
