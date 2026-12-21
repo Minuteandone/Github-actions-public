@@ -1,0 +1,57 @@
+name: GPT-2 XL | Repetition follow-up
+on:
+  push:
+    branches: [gpt2-xl-last-generation]
+    paths:
+      - '.github/workflows/gpt2-repetition.yml'
+      - 'gpt2-lineage/followup/**'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  extend:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      OMP_NUM_THREADS: '4'
+      MKL_NUM_THREADS: '4'
+      TOKENIZERS_PARALLELISM: 'false'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+          sparse-checkout: gpt2-lineage
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Retrieve original metrics
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: gpt2-lineage-report
+          run-id: '50902092797'
+          github-token: ${{ github.token }}
+          path: original/report
+      - name: Retrieve exact G12 token matrix
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: gpt2-lineage-checkpoints
+          run-id: '50902092797'
+          github-token: ${{ github.token }}
+          path: original/lineage
+      - name: Install CPU dependencies
+        run: |
+          python -m pip install --retries 3 torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --retries 3 -r gpt2-lineage/requirements.txt
+      - name: Check parent fingerprints and continue at temperature 0.8
+        run: python gpt2-lineage/followup/continue_cool.py
+      - name: Show combined results
+        run: cat extension/report/report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Save the combined report and new checkpoints
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: gpt2-repetition-extension
+          path: extension/
+          retention-days: 14
+          if-no-files-found: warn
