@@ -1,0 +1,35 @@
+name: GPT-2 XL | Prepare all six original sample files
+on:
+  push:
+    branches: [gpt2-xl-full-scale]
+    paths:
+      - 'gpt2-xl-full/data.py'
+      - 'gpt2-xl-full/prepare.py'
+      - '.github/workflows/gpt2-xl-data.yml'
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      RAYON_NUM_THREADS: '4'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          sparse-checkout: gpt2-xl-full
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 tokenizers==0.21.4
+      - name: Download, check and tokenize the two complete XL datasets
+        run: python -u gpt2-xl-full/data.py xl-cache
+      - name: Build all-target short-context counts and six 1,024-token blocks
+        run: python -u gpt2-xl-full/prepare.py --reuse
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: xl-inputs
+          path: xl-inputs/
+          if-no-files-found: error
+          retention-days: 14
