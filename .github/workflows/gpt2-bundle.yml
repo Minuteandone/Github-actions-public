@@ -1,0 +1,52 @@
+name: GPT-2 XL | Download the experiment
+on:
+  push:
+    branches: [gpt2-xl-last-generation]
+    paths:
+      - '.github/workflows/gpt2-bundle.yml'
+      - 'gpt2-lineage/results/assemble.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  package:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            gpt2-lineage
+            .github/workflows
+      - name: Retrieve the original report
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: gpt2-lineage-report
+          run-id: '50902092797'
+          github-token: ${{ github.token }}
+          path: original/report
+      - name: Retrieve the original checkpoints
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: gpt2-lineage-checkpoints
+          run-id: '50902092797'
+          github-token: ${{ github.token }}
+          path: original/lineage
+      - name: Retrieve the extra generations
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: gpt2-repetition-extension
+          run-id: '50903922461'
+          github-token: ${{ github.token }}
+          path: extension
+      - name: Check the source and assemble the full archive
+        run: python3 gpt2-lineage/results/assemble.py package original extension
+      - name: Upload all generations, report, source, tests and working files
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: GPT2-Lineage-Experiment
+          path: package/
+          include-hidden-files: true
+          retention-days: 90
+          if-no-files-found: error
