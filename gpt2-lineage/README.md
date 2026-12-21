@@ -44,3 +44,21 @@ TOKENIZERS_PARALLELISM=false python gpt2-lineage/run.py --out output
 ```
 
 For a quick pipeline test, add `--epochs 1 --rows 128 --generations 2`. For unrestricted sampling, pass `--top-k 0`. The time limit is checked before starting each generation. File hashes, software versions, seeds and per-epoch training losses are recorded for comparison.
+
+## What happened on December 21, 2026
+
+In the [first run](https://github.com/Minuteandone/Github-actions-public/actions/runs/50902092797), both lines scored worse than uniform prediction on held-out WebText by G3. The cooler line crossed that threshold on both test sets at G3, and the standard line at G4. Ten consecutive failures ended the first run at G12 and G13 respectively.
+
+The [repetition follow-up](https://github.com/Minuteandone/Github-actions-public/actions/runs/50903922461) continued only the cooler line from its exact saved G12 output. It kept the same training, sampling and repetition settings, disabled the prediction stop and capped the follow-up at G18. The fraction of distinct five-token windows fell to 9.84% at G13 and 7.41% at G14, confirming severe repetition under the original rule. The standard line still had 93.42% distinct windows at G13 despite its poor test performance.
+
+| Line and generation | Training loss | WebText loss | Active tokens | Distinct five-token windows | Rows starting with “The first foury” |
+|---|---:|---:|---:|---:|---:|
+| Standard G1 | 4.439 | 5.142 | 666 | 99.5% | 0/512 |
+| Cooler G1 | 4.439 | 5.142 | 647 | 98.1% | 0/512 |
+| Standard G13 | 1.812 | 9.220 | 301 | 93.4% | 0/512 |
+| Cooler G13 | 0.176 | 10.940 | 131 | 9.8% | 448/512 |
+| Cooler G14 | 0.138 | 10.580 | 122 | 7.4% | 465/512 |
+
+The string “foury” never occurred in this run’s 512 starting excerpts. The exact opening “The first foury” appeared once among the cooler line’s 512 G3 documents and in 90.8% of them by G14. The phrase was identified after inspecting the samples and was never a training prompt or stopping condition.
+
+The follow-up artifact contains the combined report and two new checkpoints. To repeat this extension locally, extract the two original artifacts under original/report and original/lineage, then run `python gpt2-lineage/followup/continue_cool.py`. This script checks the original run’s commit, generation-zero tokens and G12 parent fingerprint before training.
