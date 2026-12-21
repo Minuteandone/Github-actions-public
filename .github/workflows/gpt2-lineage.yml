@@ -1,0 +1,63 @@
+name: GPT-2 XL | The last generation
+on:
+  push:
+    branches: [gpt2-xl-last-generation]
+    paths:
+      - '.github/workflows/gpt2-lineage.yml'
+      - 'gpt2-lineage/*.py'
+      - 'gpt2-lineage/requirements.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: gpt2-lineage-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  train:
+    name: Train and test two lines of GPT-2 XL descendants
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      OMP_NUM_THREADS: '4'
+      MKL_NUM_THREADS: '4'
+      TOKENIZERS_PARALLELISM: 'false'
+      PYTHONUNBUFFERED: '1'
+      PIP_DISABLE_PIP_VERSION_CHECK: '1'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+          sparse-checkout: gpt2-lineage
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Install CPU dependencies
+        run: |
+          python -m pip install --retries 3 torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --retries 3 -r gpt2-lineage/requirements.txt
+      - name: Check causality, sampling, metrics and fresh initialisation
+        run: python -m unittest discover -s gpt2-lineage -v
+      - name: Train fresh students, evaluate and sample
+        run: python gpt2-lineage/run.py --generations 100 --minutes 25
+      - name: Show the scorecard
+        if: always()
+        run: |
+          if [ -f output/report/report.md ]; then
+            cat output/report/report.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Upload samples and scores
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: gpt2-lineage-report
+          path: output/report/
+          retention-days: 30
+          if-no-files-found: warn
+      - name: Upload all students and their output
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: gpt2-lineage-checkpoints
+          path: output/lineage/
+          retention-days: 14
+          if-no-files-found: warn
