@@ -1,0 +1,71 @@
+name: GPT-2 XL | Train two full-size students
+on:
+  push:
+    branches: [gpt2-xl-full-scale]
+    paths:
+      - '.github/workflows/gpt2-xl-trial.yml'
+      - 'gpt2-xl-full/trial.py'
+      - 'gpt2-xl-full/network.py'
+      - 'gpt2-xl-full/test_xl.py'
+permissions:
+  actions: read
+  contents: read
+concurrency:
+  group: gpt2-xl-full-scale
+  cancel-in-progress: false
+jobs:
+  trial:
+    name: Full architecture and bounded token coverage
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    env:
+      OMP_NUM_THREADS: '4'
+      MKL_NUM_THREADS: '4'
+      MALLOC_ARENA_MAX: '2'
+      TOKENIZERS_PARALLELISM: 'false'
+      PYTHONUNBUFFERED: '1'
+      HF_HUB_OFFLINE: '1'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          sparse-checkout: gpt2-xl-full
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: xl-inputs
+          run-id: '50907309727'
+          github-token: ${{ github.token }}
+          path: xl-inputs
+      - name: Install pinned CPU build and model implementation
+        run: |
+          python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r gpt2-xl-full/requirements.txt
+      - name: Verify architecture, weighting, SGD and decoding
+        run: python -m unittest discover -s gpt2-xl-full -v
+      - name: G1 | All targets with short histories, then six 1024-token blocks
+        run: python gpt2-xl-full/trial.py 1
+      - name: Save the first student's coverage and exact outputs
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: xl-first-student
+          path: xl-results/
+          if-no-files-found: warn
+          retention-days: 7
+      - name: G2 | Fresh GPT-2 XL using only G1 outputs
+        run: python gpt2-xl-full/trial.py 2
+      - name: Print measured coverage and throughput
+        run: cat xl-results/report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Save architecture, measurements, generated IDs and decoded samples
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: gpt2-xl-full-trial
+          path: xl-results/
+          if-no-files-found: warn
+          retention-days: 90
